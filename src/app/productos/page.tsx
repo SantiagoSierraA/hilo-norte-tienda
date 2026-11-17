@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { ProductGrid } from "@/features/productos/components/ProductGrid";
-import { obtenerProductos } from "@/features/productos/services/productos";
+import { Catalog } from "@/features/productos/components/Catalog";
+import { filtrosDesdeParams } from "@/features/productos/filtros";
+import { obtenerCategorias, obtenerProductos } from "@/features/productos/services/productos";
 
 export const metadata: Metadata = {
   title: "Catálogo de productos",
@@ -8,18 +9,25 @@ export const metadata: Metadata = {
     "Explora todo el catálogo de Hilo Norte: poleras, camisas, jeans, chaquetas, vestidos, zapatillas y accesorios con precio y stock al día.",
 };
 
-// Server Component: la lista se obtiene de la API en el servidor (SSR) y se renderiza
-// dinámicamente desde los datos, sin escribir productos a mano en el JSX.
-export default async function CatalogoPage() {
-  const productos = await obtenerProductos();
+export default async function CatalogoPage({ searchParams }: PageProps<"/productos">) {
+  const [productos, categorias, params] = await Promise.all([
+    obtenerProductos(),
+    obtenerCategorias(),
+    searchParams,
+  ]);
 
   return (
     <div className="flex flex-col gap-8">
       <header>
         <h1 className="font-display text-4xl font-semibold">Catálogo</h1>
-        <p className="mt-1 text-gris">{productos.length} productos disponibles en la tienda.</p>
+        <p className="mt-1 text-gris">Busca, filtra y ordena entre los {productos.length} productos de la tienda.</p>
       </header>
-      <ProductGrid productos={productos} />
+      <Catalog
+        key={typeof params.categoria === "string" ? params.categoria : ""}
+        productos={productos}
+        categorias={categorias}
+        filtrosIniciales={filtrosDesdeParams(params)}
+      />
     </div>
   );
 }
