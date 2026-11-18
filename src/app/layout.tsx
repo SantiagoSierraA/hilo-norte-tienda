@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Geist } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { CartProvider } from "@/features/carrito/CartContext";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -9,13 +10,11 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-// Tipografía de títulos: serif con carácter para la identidad de la tienda.
 const fraunces = Fraunces({
   variable: "--font-fraunces",
   subsets: ["latin"],
 });
 
-// Metadatos base: cada página define su título y se completa con la plantilla.
 export const metadata: Metadata = {
   title: {
     default: "Hilo Norte | Ropa y accesorios en Antofagasta",
@@ -43,11 +42,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Saltar al contenido
         </a>
-        <Navbar />
-        <main id="contenido" className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
-          {children}
-        </main>
-        <Footer />
+        <CartProvider>
+          <Navbar />
+          <main id="contenido" className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
+            {children}
+          </main>
+          <Footer />
+        </CartProvider>
       </body>
     </html>
   );
