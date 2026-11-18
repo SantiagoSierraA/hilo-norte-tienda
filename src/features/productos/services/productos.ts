@@ -22,3 +22,7 @@ export async function obtenerProducto(id: string) {
 export function obtenerCategorias() {
   return api.get<Categoria[]>("/categorias");
 }
+
+export function actualizarStock(id: string, stock: number) {
+  return api.patch<Producto>(`/productos/${encodeURIComponent(id)}`, { stock });
+}
