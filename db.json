@@ -1,0 +1,3898 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nombre": "Poleras",
+      "descripcion": "Poleras básicas, gráficas y de distintos cortes"
+    },
+    {
+      "id": "2",
+      "nombre": "Camisas",
+      "descripcion": "Camisas casuales y formales"
+    },
+    {
+      "id": "3",
+      "nombre": "Pantalones",
+      "descripcion": "Pantalones de vestir, cargo y casuales"
+    },
+    {
+      "id": "4",
+      "nombre": "Jeans",
+      "descripcion": "Jeans de diferentes cortes"
+    },
+    {
+      "id": "5",
+      "nombre": "Polerones",
+      "descripcion": "Polerones con y sin capucha"
+    },
+    {
+      "id": "6",
+      "nombre": "Chaquetas",
+      "descripcion": "Chaquetas y abrigos para distintas temporadas"
+    },
+    {
+      "id": "7",
+      "nombre": "Vestidos",
+      "descripcion": "Vestidos casuales y de ocasión"
+    },
+    {
+      "id": "8",
+      "nombre": "Faldas",
+      "descripcion": "Faldas cortas, midi y largas"
+    },
+    {
+      "id": "9",
+      "nombre": "Shorts",
+      "descripcion": "Shorts para días cálidos y actividades"
+    },
+    {
+      "id": "10",
+      "nombre": "Zapatillas",
+      "descripcion": "Calzado urbano y deportivo"
+    },
+    {
+      "id": "11",
+      "nombre": "Accesorios",
+      "descripcion": "Complementos para distintos estilos"
+    },
+    {
+      "id": "12",
+      "nombre": "Ropa deportiva",
+      "descripcion": "Prendas para entrenamiento y actividad física"
+    }
+  ],
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Polera básica algodón Negro",
+      "descripcion": "Polera básica algodón en color negro, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 9990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+001",
+      "stock": 16,
+      "destacado": true,
+      "marca": "Norte Urbano",
+      "color": "Negro",
+      "sku": "ROP-0001",
+      "fechaIngreso": "2026-07-04"
+    },
+    {
+      "id": "2",
+      "nombre": "Polera oversize Beige",
+      "descripcion": "Polera oversize en color beige, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 9990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+002",
+      "stock": 53,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Beige",
+      "sku": "ROP-0002",
+      "fechaIngreso": "2026-07-07"
+    },
+    {
+      "id": "3",
+      "nombre": "Polera estampada Burdeo",
+      "descripcion": "Polera estampada en color burdeo, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 12990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+003",
+      "stock": 35,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Burdeo",
+      "sku": "ROP-0003",
+      "fechaIngreso": "2026-07-10"
+    },
+    {
+      "id": "4",
+      "nombre": "Polera cuello V Rosa",
+      "descripcion": "Polera cuello V en color rosa, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 14990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+004",
+      "stock": 16,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Rosa",
+      "sku": "ROP-0004",
+      "fechaIngreso": "2026-07-13"
+    },
+    {
+      "id": "5",
+      "nombre": "Polera manga larga Negro",
+      "descripcion": "Polera manga larga en color negro, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+005",
+      "stock": 27,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Negro",
+      "sku": "ROP-0005",
+      "fechaIngreso": "2026-07-16"
+    },
+    {
+      "id": "6",
+      "nombre": "Polera crop Beige",
+      "descripcion": "Polera crop en color beige, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 7990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+006",
+      "stock": 55,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Beige",
+      "sku": "ROP-0006",
+      "fechaIngreso": "2026-07-19"
+    },
+    {
+      "id": "7",
+      "nombre": "Polera rayada Burdeo",
+      "descripcion": "Polera rayada en color burdeo, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 11990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+007",
+      "stock": 49,
+      "destacado": true,
+      "marca": "Trama",
+      "color": "Burdeo",
+      "sku": "ROP-0007",
+      "fechaIngreso": "2026-07-22"
+    },
+    {
+      "id": "8",
+      "nombre": "Polera pique Rosa",
+      "descripcion": "Polera pique en color rosa, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 12990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+008",
+      "stock": 59,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Rosa",
+      "sku": "ROP-0008",
+      "fechaIngreso": "2026-07-25"
+    },
+    {
+      "id": "9",
+      "nombre": "Polera relaxed Negro",
+      "descripcion": "Polera relaxed en color negro, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 14990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+009",
+      "stock": 18,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Negro",
+      "sku": "ROP-0009",
+      "fechaIngreso": "2026-07-28"
+    },
+    {
+      "id": "10",
+      "nombre": "Polera gráfica Beige",
+      "descripcion": "Polera gráfica en color beige, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Poleras",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+010",
+      "stock": 41,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Beige",
+      "sku": "ROP-0010",
+      "fechaIngreso": "2026-07-31"
+    },
+    {
+      "id": "11",
+      "nombre": "Camisa lino Blanco",
+      "descripcion": "Camisa lino en color blanco, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 21990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+011",
+      "stock": 10,
+      "destacado": true,
+      "marca": "Cumbre",
+      "color": "Blanco",
+      "sku": "ROP-0011",
+      "fechaIngreso": "2026-08-03"
+    },
+    {
+      "id": "12",
+      "nombre": "Camisa Oxford Verde oliva",
+      "descripcion": "Camisa Oxford en color verde oliva, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+012",
+      "stock": 59,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Verde oliva",
+      "sku": "ROP-0012",
+      "fechaIngreso": "2026-08-06"
+    },
+    {
+      "id": "13",
+      "nombre": "Camisa denim Celeste",
+      "descripcion": "Camisa denim en color celeste, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+013",
+      "stock": 51,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Celeste",
+      "sku": "ROP-0013",
+      "fechaIngreso": "2026-08-09"
+    },
+    {
+      "id": "14",
+      "nombre": "Camisa manga corta Terracota",
+      "descripcion": "Camisa manga corta en color terracota, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+014",
+      "stock": 18,
+      "destacado": true,
+      "marca": "Distrito 21",
+      "color": "Terracota",
+      "sku": "ROP-0014",
+      "fechaIngreso": "2026-08-12"
+    },
+    {
+      "id": "15",
+      "nombre": "Camisa formal slim Blanco",
+      "descripcion": "Camisa formal slim en color blanco, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+015",
+      "stock": 30,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Blanco",
+      "sku": "ROP-0015",
+      "fechaIngreso": "2026-08-15"
+    },
+    {
+      "id": "16",
+      "nombre": "Camisa cuadros Verde oliva",
+      "descripcion": "Camisa cuadros en color verde oliva, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+016",
+      "stock": 25,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Verde oliva",
+      "sku": "ROP-0016",
+      "fechaIngreso": "2026-08-18"
+    },
+    {
+      "id": "17",
+      "nombre": "Camisa cuello mao Celeste",
+      "descripcion": "Camisa cuello mao en color celeste, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 26990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+017",
+      "stock": 14,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Celeste",
+      "sku": "ROP-0017",
+      "fechaIngreso": "2026-08-21"
+    },
+    {
+      "id": "18",
+      "nombre": "Camisa oversize Terracota",
+      "descripcion": "Camisa oversize en color terracota, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+018",
+      "stock": 53,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Terracota",
+      "sku": "ROP-0018",
+      "fechaIngreso": "2026-08-24"
+    },
+    {
+      "id": "19",
+      "nombre": "Camisa popelina Blanco",
+      "descripcion": "Camisa popelina en color blanco, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+019",
+      "stock": 0,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Blanco",
+      "sku": "ROP-0019",
+      "fechaIngreso": "2026-08-27"
+    },
+    {
+      "id": "20",
+      "nombre": "Camisa textura Verde oliva",
+      "descripcion": "Camisa textura en color verde oliva, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Camisas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+020",
+      "stock": 33,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Verde oliva",
+      "sku": "ROP-0020",
+      "fechaIngreso": "2026-08-30"
+    },
+    {
+      "id": "21",
+      "nombre": "Pantalón cargo Azul marino",
+      "descripcion": "Pantalón cargo en color azul marino, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 31990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+021",
+      "stock": 37,
+      "destacado": true,
+      "marca": "Bahía",
+      "color": "Azul marino",
+      "sku": "ROP-0021",
+      "fechaIngreso": "2026-09-02"
+    },
+    {
+      "id": "22",
+      "nombre": "Pantalón chino Gris",
+      "descripcion": "Pantalón chino en color gris, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+022",
+      "stock": 16,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Gris",
+      "sku": "ROP-0022",
+      "fechaIngreso": "2026-09-05"
+    },
+    {
+      "id": "23",
+      "nombre": "Pantalón sastrero Café",
+      "descripcion": "Pantalón sastrero en color café, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+023",
+      "stock": 17,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Café",
+      "sku": "ROP-0023",
+      "fechaIngreso": "2026-09-08"
+    },
+    {
+      "id": "24",
+      "nombre": "Pantalón wide leg Crema",
+      "descripcion": "Pantalón wide leg en color crema, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+024",
+      "stock": 34,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Crema",
+      "sku": "ROP-0024",
+      "fechaIngreso": "2026-09-11"
+    },
+    {
+      "id": "25",
+      "nombre": "Pantalón jogger Azul marino",
+      "descripcion": "Pantalón jogger en color azul marino, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+025",
+      "stock": 30,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Azul marino",
+      "sku": "ROP-0025",
+      "fechaIngreso": "2026-09-14"
+    },
+    {
+      "id": "26",
+      "nombre": "Pantalón recto Gris",
+      "descripcion": "Pantalón recto en color gris, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+026",
+      "stock": 30,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Gris",
+      "sku": "ROP-0026",
+      "fechaIngreso": "2026-09-17"
+    },
+    {
+      "id": "27",
+      "nombre": "Pantalón gabardina Café",
+      "descripcion": "Pantalón gabardina en color café, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 36990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+027",
+      "stock": 4,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Café",
+      "sku": "ROP-0027",
+      "fechaIngreso": "2026-09-20"
+    },
+    {
+      "id": "28",
+      "nombre": "Pantalón palazzo Crema",
+      "descripcion": "Pantalón palazzo en color crema, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+028",
+      "stock": 36,
+      "destacado": true,
+      "marca": "Línea Base",
+      "color": "Crema",
+      "sku": "ROP-0028",
+      "fechaIngreso": "2026-09-23"
+    },
+    {
+      "id": "29",
+      "nombre": "Pantalón tapered Azul marino",
+      "descripcion": "Pantalón tapered en color azul marino, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+029",
+      "stock": 22,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Azul marino",
+      "sku": "ROP-0029",
+      "fechaIngreso": "2026-09-26"
+    },
+    {
+      "id": "30",
+      "nombre": "Pantalón técnico Gris",
+      "descripcion": "Pantalón técnico en color gris, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Pantalones",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+030",
+      "stock": 8,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Gris",
+      "sku": "ROP-0030",
+      "fechaIngreso": "2026-09-29"
+    },
+    {
+      "id": "31",
+      "nombre": "Jeans straight Beige",
+      "descripcion": "Jeans straight en color beige, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 36990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+031",
+      "stock": 36,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Beige",
+      "sku": "ROP-0031",
+      "fechaIngreso": "2026-10-02"
+    },
+    {
+      "id": "32",
+      "nombre": "Jeans skinny Burdeo",
+      "descripcion": "Jeans skinny en color burdeo, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+032",
+      "stock": 47,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Burdeo",
+      "sku": "ROP-0032",
+      "fechaIngreso": "2026-10-05"
+    },
+    {
+      "id": "33",
+      "nombre": "Jeans relaxed Rosa",
+      "descripcion": "Jeans relaxed en color rosa, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 21990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+033",
+      "stock": 58,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Rosa",
+      "sku": "ROP-0033",
+      "fechaIngreso": "2026-10-08"
+    },
+    {
+      "id": "34",
+      "nombre": "Jeans mom fit Negro",
+      "descripcion": "Jeans mom fit en color negro, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 26990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+034",
+      "stock": 58,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Negro",
+      "sku": "ROP-0034",
+      "fechaIngreso": "2026-10-11"
+    },
+    {
+      "id": "35",
+      "nombre": "Jeans wide leg Beige",
+      "descripcion": "Jeans wide leg en color beige, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+035",
+      "stock": 18,
+      "destacado": true,
+      "marca": "Norte Urbano",
+      "color": "Beige",
+      "sku": "ROP-0035",
+      "fechaIngreso": "2026-10-14"
+    },
+    {
+      "id": "36",
+      "nombre": "Jeans slim Burdeo",
+      "descripcion": "Jeans slim en color burdeo, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+036",
+      "stock": 45,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Burdeo",
+      "sku": "ROP-0036",
+      "fechaIngreso": "2026-10-17"
+    },
+    {
+      "id": "37",
+      "nombre": "Jeans flare Rosa",
+      "descripcion": "Jeans flare en color rosa, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 41990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+037",
+      "stock": 10,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Rosa",
+      "sku": "ROP-0037",
+      "fechaIngreso": "2026-10-20"
+    },
+    {
+      "id": "38",
+      "nombre": "Jeans baggy Negro",
+      "descripcion": "Jeans baggy en color negro, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 21990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+038",
+      "stock": 0,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Negro",
+      "sku": "ROP-0038",
+      "fechaIngreso": "2026-10-23"
+    },
+    {
+      "id": "39",
+      "nombre": "Jeans bootcut Beige",
+      "descripcion": "Jeans bootcut en color beige, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 26990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+039",
+      "stock": 24,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Beige",
+      "sku": "ROP-0039",
+      "fechaIngreso": "2026-10-26"
+    },
+    {
+      "id": "40",
+      "nombre": "Jeans vintage Burdeo",
+      "descripcion": "Jeans vintage en color burdeo, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Jeans",
+      "tallas": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+040",
+      "stock": 49,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Burdeo",
+      "sku": "ROP-0040",
+      "fechaIngreso": "2026-10-29"
+    },
+    {
+      "id": "41",
+      "nombre": "Polerón hoodie Verde oliva",
+      "descripcion": "Polerón hoodie en color verde oliva, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 41990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+041",
+      "stock": 56,
+      "destacado": true,
+      "marca": "Impulso",
+      "color": "Verde oliva",
+      "sku": "ROP-0041",
+      "fechaIngreso": "2026-11-01"
+    },
+    {
+      "id": "42",
+      "nombre": "Polerón crewneck Celeste",
+      "descripcion": "Polerón crewneck en color celeste, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+042",
+      "stock": 37,
+      "destacado": true,
+      "marca": "Horizonte",
+      "color": "Celeste",
+      "sku": "ROP-0042",
+      "fechaIngreso": "2026-11-04"
+    },
+    {
+      "id": "43",
+      "nombre": "Polerón cierre completo Terracota",
+      "descripcion": "Polerón cierre completo en color terracota, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+043",
+      "stock": 4,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Terracota",
+      "sku": "ROP-0043",
+      "fechaIngreso": "2026-11-07"
+    },
+    {
+      "id": "44",
+      "nombre": "Polerón oversize Blanco",
+      "descripcion": "Polerón oversize en color blanco, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+044",
+      "stock": 9,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Blanco",
+      "sku": "ROP-0044",
+      "fechaIngreso": "2026-07-03"
+    },
+    {
+      "id": "45",
+      "nombre": "Polerón fleece Verde oliva",
+      "descripcion": "Polerón fleece en color verde oliva, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+045",
+      "stock": 42,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Verde oliva",
+      "sku": "ROP-0045",
+      "fechaIngreso": "2026-07-06"
+    },
+    {
+      "id": "46",
+      "nombre": "Polerón estampado Celeste",
+      "descripcion": "Polerón estampado en color celeste, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+046",
+      "stock": 23,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Celeste",
+      "sku": "ROP-0046",
+      "fechaIngreso": "2026-07-09"
+    },
+    {
+      "id": "47",
+      "nombre": "Polerón half zip Terracota",
+      "descripcion": "Polerón half zip en color terracota, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 21990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+047",
+      "stock": 57,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Terracota",
+      "sku": "ROP-0047",
+      "fechaIngreso": "2026-07-12"
+    },
+    {
+      "id": "48",
+      "nombre": "Polerón básico Blanco",
+      "descripcion": "Polerón básico en color blanco, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+048",
+      "stock": 15,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Blanco",
+      "sku": "ROP-0048",
+      "fechaIngreso": "2026-07-15"
+    },
+    {
+      "id": "49",
+      "nombre": "Polerón técnico Verde oliva",
+      "descripcion": "Polerón técnico en color verde oliva, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+049",
+      "stock": 29,
+      "destacado": true,
+      "marca": "Trama",
+      "color": "Verde oliva",
+      "sku": "ROP-0049",
+      "fechaIngreso": "2026-07-18"
+    },
+    {
+      "id": "50",
+      "nombre": "Polerón cropped Celeste",
+      "descripcion": "Polerón cropped en color celeste, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Polerones",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+050",
+      "stock": 27,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Celeste",
+      "sku": "ROP-0050",
+      "fechaIngreso": "2026-07-21"
+    },
+    {
+      "id": "51",
+      "nombre": "Chaqueta denim Gris",
+      "descripcion": "Chaqueta denim en color gris, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 31990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+051",
+      "stock": 21,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Gris",
+      "sku": "ROP-0051",
+      "fechaIngreso": "2026-07-24"
+    },
+    {
+      "id": "52",
+      "nombre": "Chaqueta bomber Café",
+      "descripcion": "Chaqueta bomber en color café, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+052",
+      "stock": 6,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Café",
+      "sku": "ROP-0052",
+      "fechaIngreso": "2026-07-27"
+    },
+    {
+      "id": "53",
+      "nombre": "Chaqueta acolchada Crema",
+      "descripcion": "Chaqueta acolchada en color crema, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 49990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+053",
+      "stock": 6,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Crema",
+      "sku": "ROP-0053",
+      "fechaIngreso": "2026-07-30"
+    },
+    {
+      "id": "54",
+      "nombre": "Chaqueta cortaviento Azul marino",
+      "descripcion": "Chaqueta cortaviento en color azul marino, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 59990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+054",
+      "stock": 29,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Azul marino",
+      "sku": "ROP-0054",
+      "fechaIngreso": "2026-08-02"
+    },
+    {
+      "id": "55",
+      "nombre": "Chaqueta impermeable Gris",
+      "descripcion": "Chaqueta impermeable en color gris, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 69990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+055",
+      "stock": 50,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Gris",
+      "sku": "ROP-0055",
+      "fechaIngreso": "2026-08-05"
+    },
+    {
+      "id": "56",
+      "nombre": "Chaqueta varsity Café",
+      "descripcion": "Chaqueta varsity en color café, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+056",
+      "stock": 59,
+      "destacado": true,
+      "marca": "Distrito 21",
+      "color": "Café",
+      "sku": "ROP-0056",
+      "fechaIngreso": "2026-08-08"
+    },
+    {
+      "id": "57",
+      "nombre": "Chaqueta polar Crema",
+      "descripcion": "Chaqueta polar en color crema, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 41990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+057",
+      "stock": 0,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Crema",
+      "sku": "ROP-0057",
+      "fechaIngreso": "2026-08-11"
+    },
+    {
+      "id": "58",
+      "nombre": "Chaqueta de paño Azul marino",
+      "descripcion": "Chaqueta de paño en color azul marino, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 49990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+058",
+      "stock": 43,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Azul marino",
+      "sku": "ROP-0058",
+      "fechaIngreso": "2026-08-14"
+    },
+    {
+      "id": "59",
+      "nombre": "Chaqueta utility Gris",
+      "descripcion": "Chaqueta utility en color gris, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 59990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+059",
+      "stock": 45,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Gris",
+      "sku": "ROP-0059",
+      "fechaIngreso": "2026-08-17"
+    },
+    {
+      "id": "60",
+      "nombre": "Chaqueta ligera Café",
+      "descripcion": "Chaqueta ligera en color café, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 69990,
+      "categoria": "Chaquetas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+060",
+      "stock": 20,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Café",
+      "sku": "ROP-0060",
+      "fechaIngreso": "2026-08-20"
+    },
+    {
+      "id": "61",
+      "nombre": "Vestido midi Burdeo",
+      "descripcion": "Vestido midi en color burdeo, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 26990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+061",
+      "stock": 13,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Burdeo",
+      "sku": "ROP-0061",
+      "fechaIngreso": "2026-08-23"
+    },
+    {
+      "id": "62",
+      "nombre": "Vestido floral Rosa",
+      "descripcion": "Vestido floral en color rosa, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+062",
+      "stock": 30,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Rosa",
+      "sku": "ROP-0062",
+      "fechaIngreso": "2026-08-26"
+    },
+    {
+      "id": "63",
+      "nombre": "Vestido camisero Negro",
+      "descripcion": "Vestido camisero en color negro, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+063",
+      "stock": 7,
+      "destacado": true,
+      "marca": "Bahía",
+      "color": "Negro",
+      "sku": "ROP-0063",
+      "fechaIngreso": "2026-08-29"
+    },
+    {
+      "id": "64",
+      "nombre": "Vestido satinado Beige",
+      "descripcion": "Vestido satinado en color beige, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 44990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+064",
+      "stock": 15,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Beige",
+      "sku": "ROP-0064",
+      "fechaIngreso": "2026-09-01"
+    },
+    {
+      "id": "65",
+      "nombre": "Vestido casual Burdeo",
+      "descripcion": "Vestido casual en color burdeo, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+065",
+      "stock": 45,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Burdeo",
+      "sku": "ROP-0065",
+      "fechaIngreso": "2026-09-04"
+    },
+    {
+      "id": "66",
+      "nombre": "Vestido largo Rosa",
+      "descripcion": "Vestido largo en color rosa, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+066",
+      "stock": 45,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Rosa",
+      "sku": "ROP-0066",
+      "fechaIngreso": "2026-09-07"
+    },
+    {
+      "id": "67",
+      "nombre": "Vestido tejido Negro",
+      "descripcion": "Vestido tejido en color negro, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 31990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+067",
+      "stock": 38,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Negro",
+      "sku": "ROP-0067",
+      "fechaIngreso": "2026-09-10"
+    },
+    {
+      "id": "68",
+      "nombre": "Vestido cruzado Beige",
+      "descripcion": "Vestido cruzado en color beige, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+068",
+      "stock": 57,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Beige",
+      "sku": "ROP-0068",
+      "fechaIngreso": "2026-09-13"
+    },
+    {
+      "id": "69",
+      "nombre": "Vestido mini Burdeo",
+      "descripcion": "Vestido mini en color burdeo, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 44990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+069",
+      "stock": 53,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Burdeo",
+      "sku": "ROP-0069",
+      "fechaIngreso": "2026-09-16"
+    },
+    {
+      "id": "70",
+      "nombre": "Vestido de lino Rosa",
+      "descripcion": "Vestido de lino en color rosa, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Vestidos",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+070",
+      "stock": 7,
+      "destacado": true,
+      "marca": "Línea Base",
+      "color": "Rosa",
+      "sku": "ROP-0070",
+      "fechaIngreso": "2026-09-19"
+    },
+    {
+      "id": "71",
+      "nombre": "Falda plisada Celeste",
+      "descripcion": "Falda plisada en color celeste, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 26990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+071",
+      "stock": 24,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Celeste",
+      "sku": "ROP-0071",
+      "fechaIngreso": "2026-09-22"
+    },
+    {
+      "id": "72",
+      "nombre": "Falda denim Terracota",
+      "descripcion": "Falda denim en color terracota, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+072",
+      "stock": 41,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Terracota",
+      "sku": "ROP-0072",
+      "fechaIngreso": "2026-09-25"
+    },
+    {
+      "id": "73",
+      "nombre": "Falda midi Blanco",
+      "descripcion": "Falda midi en color blanco, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+073",
+      "stock": 29,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Blanco",
+      "sku": "ROP-0073",
+      "fechaIngreso": "2026-09-28"
+    },
+    {
+      "id": "74",
+      "nombre": "Falda satinada Verde oliva",
+      "descripcion": "Falda satinada en color verde oliva, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+074",
+      "stock": 19,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Verde oliva",
+      "sku": "ROP-0074",
+      "fechaIngreso": "2026-10-01"
+    },
+    {
+      "id": "75",
+      "nombre": "Falda cargo Celeste",
+      "descripcion": "Falda cargo en color celeste, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+075",
+      "stock": 17,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Celeste",
+      "sku": "ROP-0075",
+      "fechaIngreso": "2026-10-04"
+    },
+    {
+      "id": "76",
+      "nombre": "Falda mini Terracota",
+      "descripcion": "Falda mini en color terracota, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+076",
+      "stock": 0,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Terracota",
+      "sku": "ROP-0076",
+      "fechaIngreso": "2026-10-07"
+    },
+    {
+      "id": "77",
+      "nombre": "Falda larga Blanco",
+      "descripcion": "Falda larga en color blanco, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 31990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+077",
+      "stock": 21,
+      "destacado": true,
+      "marca": "Norte Urbano",
+      "color": "Blanco",
+      "sku": "ROP-0077",
+      "fechaIngreso": "2026-10-10"
+    },
+    {
+      "id": "78",
+      "nombre": "Falda pareo Verde oliva",
+      "descripcion": "Falda pareo en color verde oliva, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 34990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+078",
+      "stock": 17,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Verde oliva",
+      "sku": "ROP-0078",
+      "fechaIngreso": "2026-10-13"
+    },
+    {
+      "id": "79",
+      "nombre": "Falda cruzada Celeste",
+      "descripcion": "Falda cruzada en color celeste, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+079",
+      "stock": 48,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Celeste",
+      "sku": "ROP-0079",
+      "fechaIngreso": "2026-10-16"
+    },
+    {
+      "id": "80",
+      "nombre": "Falda A-line Terracota",
+      "descripcion": "Falda A-line en color terracota, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Faldas",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+080",
+      "stock": 60,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Terracota",
+      "sku": "ROP-0080",
+      "fechaIngreso": "2026-10-19"
+    },
+    {
+      "id": "81",
+      "nombre": "Short cargo Café",
+      "descripcion": "Short cargo en color café, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 26990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+081",
+      "stock": 44,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Café",
+      "sku": "ROP-0081",
+      "fechaIngreso": "2026-10-22"
+    },
+    {
+      "id": "82",
+      "nombre": "Short chino Crema",
+      "descripcion": "Short chino en color crema, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+082",
+      "stock": 11,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Crema",
+      "sku": "ROP-0082",
+      "fechaIngreso": "2026-10-25"
+    },
+    {
+      "id": "83",
+      "nombre": "Short denim Azul marino",
+      "descripcion": "Short denim en color azul marino, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 12990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+083",
+      "stock": 43,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Azul marino",
+      "sku": "ROP-0083",
+      "fechaIngreso": "2026-10-28"
+    },
+    {
+      "id": "84",
+      "nombre": "Short lino Gris",
+      "descripcion": "Short lino en color gris, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+084",
+      "stock": 3,
+      "destacado": true,
+      "marca": "Horizonte",
+      "color": "Gris",
+      "sku": "ROP-0084",
+      "fechaIngreso": "2026-10-31"
+    },
+    {
+      "id": "85",
+      "nombre": "Short deportivo Café",
+      "descripcion": "Short deportivo en color café, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+085",
+      "stock": 10,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Café",
+      "sku": "ROP-0085",
+      "fechaIngreso": "2026-11-03"
+    },
+    {
+      "id": "86",
+      "nombre": "Short bermuda Crema",
+      "descripcion": "Short bermuda en color crema, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+086",
+      "stock": 38,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Crema",
+      "sku": "ROP-0086",
+      "fechaIngreso": "2026-11-06"
+    },
+    {
+      "id": "87",
+      "nombre": "Short running Azul marino",
+      "descripcion": "Short running en color azul marino, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 31990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+087",
+      "stock": 37,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Azul marino",
+      "sku": "ROP-0087",
+      "fechaIngreso": "2026-07-02"
+    },
+    {
+      "id": "88",
+      "nombre": "Short relaxed Gris",
+      "descripcion": "Short relaxed en color gris, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 12990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+088",
+      "stock": 18,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Gris",
+      "sku": "ROP-0088",
+      "fechaIngreso": "2026-07-05"
+    },
+    {
+      "id": "89",
+      "nombre": "Short falda Café",
+      "descripcion": "Short falda en color café, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+089",
+      "stock": 41,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Café",
+      "sku": "ROP-0089",
+      "fechaIngreso": "2026-07-08"
+    },
+    {
+      "id": "90",
+      "nombre": "Short paperbag Crema",
+      "descripcion": "Short paperbag en color crema, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Shorts",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+090",
+      "stock": 33,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Crema",
+      "sku": "ROP-0090",
+      "fechaIngreso": "2026-07-11"
+    },
+    {
+      "id": "91",
+      "nombre": "Zapatillas urbanas Rosa",
+      "descripcion": "Zapatillas urbanas en color rosa, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 71990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+091",
+      "stock": 32,
+      "destacado": true,
+      "marca": "Impulso",
+      "color": "Rosa",
+      "sku": "ROP-0091",
+      "fechaIngreso": "2026-07-14"
+    },
+    {
+      "id": "92",
+      "nombre": "Zapatillas retro Negro",
+      "descripcion": "Zapatillas retro en color negro, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+092",
+      "stock": 33,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Negro",
+      "sku": "ROP-0092",
+      "fechaIngreso": "2026-07-17"
+    },
+    {
+      "id": "93",
+      "nombre": "Zapatillas running Beige",
+      "descripcion": "Zapatillas running en color beige, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+093",
+      "stock": 60,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Beige",
+      "sku": "ROP-0093",
+      "fechaIngreso": "2026-07-20"
+    },
+    {
+      "id": "94",
+      "nombre": "Zapatillas canvas Burdeo",
+      "descripcion": "Zapatillas canvas en color burdeo, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 49990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+094",
+      "stock": 44,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Burdeo",
+      "sku": "ROP-0094",
+      "fechaIngreso": "2026-07-23"
+    },
+    {
+      "id": "95",
+      "nombre": "Zapatillas skate Rosa",
+      "descripcion": "Zapatillas skate en color rosa, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 59990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+095",
+      "stock": 0,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Rosa",
+      "sku": "ROP-0095",
+      "fechaIngreso": "2026-07-26"
+    },
+    {
+      "id": "96",
+      "nombre": "Zapatillas minimalistas Negro",
+      "descripcion": "Zapatillas minimalistas en color negro, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 69990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+096",
+      "stock": 5,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Negro",
+      "sku": "ROP-0096",
+      "fechaIngreso": "2026-07-29"
+    },
+    {
+      "id": "97",
+      "nombre": "Zapatillas chunky Beige",
+      "descripcion": "Zapatillas chunky en color beige, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 31990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+097",
+      "stock": 30,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Beige",
+      "sku": "ROP-0097",
+      "fechaIngreso": "2026-08-01"
+    },
+    {
+      "id": "98",
+      "nombre": "Zapatillas training Burdeo",
+      "descripcion": "Zapatillas training en color burdeo, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+098",
+      "stock": 47,
+      "destacado": true,
+      "marca": "Distrito 21",
+      "color": "Burdeo",
+      "sku": "ROP-0098",
+      "fechaIngreso": "2026-08-04"
+    },
+    {
+      "id": "99",
+      "nombre": "Zapatillas clásicas Rosa",
+      "descripcion": "Zapatillas clásicas en color rosa, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 49990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+099",
+      "stock": 47,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Rosa",
+      "sku": "ROP-0099",
+      "fechaIngreso": "2026-08-07"
+    },
+    {
+      "id": "100",
+      "nombre": "Zapatillas plataforma Negro",
+      "descripcion": "Zapatillas plataforma en color negro, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 59990,
+      "categoria": "Zapatillas",
+      "tallas": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+100",
+      "stock": 12,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Negro",
+      "sku": "ROP-0100",
+      "fechaIngreso": "2026-08-10"
+    },
+    {
+      "id": "101",
+      "nombre": "Gorro beanie Terracota",
+      "descripcion": "Gorro beanie en color terracota, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 7990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+101",
+      "stock": 40,
+      "destacado": false,
+      "marca": "Norte Urbano",
+      "color": "Terracota",
+      "sku": "ROP-0101",
+      "fechaIngreso": "2026-08-13"
+    },
+    {
+      "id": "102",
+      "nombre": "Gorra clásica Blanco",
+      "descripcion": "Gorra clásica en color blanco, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 8990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+102",
+      "stock": 18,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Blanco",
+      "sku": "ROP-0102",
+      "fechaIngreso": "2026-08-16"
+    },
+    {
+      "id": "103",
+      "nombre": "Cinturón tejido Verde oliva",
+      "descripcion": "Cinturón tejido en color verde oliva, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 11990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+103",
+      "stock": 13,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Verde oliva",
+      "sku": "ROP-0103",
+      "fechaIngreso": "2026-08-19"
+    },
+    {
+      "id": "104",
+      "nombre": "Cinturón cuero sintético Celeste",
+      "descripcion": "Cinturón cuero sintético en color celeste, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+104",
+      "stock": 21,
+      "destacado": false,
+      "marca": "Aura Studio",
+      "color": "Celeste",
+      "sku": "ROP-0104",
+      "fechaIngreso": "2026-08-22"
+    },
+    {
+      "id": "105",
+      "nombre": "Bolso tote Terracota",
+      "descripcion": "Bolso tote en color terracota, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+105",
+      "stock": 21,
+      "destacado": true,
+      "marca": "Bahía",
+      "color": "Terracota",
+      "sku": "ROP-0105",
+      "fechaIngreso": "2026-08-25"
+    },
+    {
+      "id": "106",
+      "nombre": "Mochila urbana Blanco",
+      "descripcion": "Mochila urbana en color blanco, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 5990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+106",
+      "stock": 66,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Blanco",
+      "sku": "ROP-0106",
+      "fechaIngreso": "2026-08-28"
+    },
+    {
+      "id": "107",
+      "nombre": "Bufanda tejida Verde oliva",
+      "descripcion": "Bufanda tejida en color verde oliva, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 10990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+107",
+      "stock": 27,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Verde oliva",
+      "sku": "ROP-0107",
+      "fechaIngreso": "2026-08-31"
+    },
+    {
+      "id": "108",
+      "nombre": "Calcetines pack Celeste",
+      "descripcion": "Calcetines pack en color celeste, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 11990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+108",
+      "stock": 72,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Celeste",
+      "sku": "ROP-0108",
+      "fechaIngreso": "2026-09-03"
+    },
+    {
+      "id": "109",
+      "nombre": "Billetera compacta Terracota",
+      "descripcion": "Billetera compacta en color terracota, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 15990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+109",
+      "stock": 17,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Terracota",
+      "sku": "ROP-0109",
+      "fechaIngreso": "2026-09-06"
+    },
+    {
+      "id": "110",
+      "nombre": "Bolso cruzado Blanco",
+      "descripcion": "Bolso cruzado en color blanco, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Accesorios",
+      "tallas": [
+        "Única"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+110",
+      "stock": 74,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Blanco",
+      "sku": "ROP-0110",
+      "fechaIngreso": "2026-09-09"
+    },
+    {
+      "id": "111",
+      "nombre": "Calza deportiva Crema",
+      "descripcion": "Calza deportiva en color crema, de la colección Cumbre. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 19990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+111",
+      "stock": 46,
+      "destacado": false,
+      "marca": "Cumbre",
+      "color": "Crema",
+      "sku": "ROP-0111",
+      "fechaIngreso": "2026-09-12"
+    },
+    {
+      "id": "112",
+      "nombre": "Top deportivo Azul marino",
+      "descripcion": "Top deportivo en color azul marino, de la colección Aura Studio. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 22990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+112",
+      "stock": 12,
+      "destacado": true,
+      "marca": "Aura Studio",
+      "color": "Azul marino",
+      "sku": "ROP-0112",
+      "fechaIngreso": "2026-09-15"
+    },
+    {
+      "id": "113",
+      "nombre": "Polera dry fit Gris",
+      "descripcion": "Polera dry fit en color gris, de la colección Bahía. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+113",
+      "stock": 58,
+      "destacado": false,
+      "marca": "Bahía",
+      "color": "Gris",
+      "sku": "ROP-0113",
+      "fechaIngreso": "2026-09-18"
+    },
+    {
+      "id": "114",
+      "nombre": "Buzo jogger Café",
+      "descripcion": "Buzo jogger en color café, de la colección Distrito 21. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+114",
+      "stock": 0,
+      "destacado": false,
+      "marca": "Distrito 21",
+      "color": "Café",
+      "sku": "ROP-0114",
+      "fechaIngreso": "2026-09-21"
+    },
+    {
+      "id": "115",
+      "nombre": "Cortaviento running Crema",
+      "descripcion": "Cortaviento running en color crema, de la colección Trama. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 12990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+115",
+      "stock": 4,
+      "destacado": false,
+      "marca": "Trama",
+      "color": "Crema",
+      "sku": "ROP-0115",
+      "fechaIngreso": "2026-09-24"
+    },
+    {
+      "id": "116",
+      "nombre": "Short training Azul marino",
+      "descripcion": "Short training en color azul marino, de la colección Raíz. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 17990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+116",
+      "stock": 18,
+      "destacado": false,
+      "marca": "Raíz",
+      "color": "Azul marino",
+      "sku": "ROP-0116",
+      "fechaIngreso": "2026-09-27"
+    },
+    {
+      "id": "117",
+      "nombre": "Sudadera training Gris",
+      "descripcion": "Sudadera training en color gris, de la colección Impulso. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 24990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+117",
+      "stock": 24,
+      "destacado": false,
+      "marca": "Impulso",
+      "color": "Gris",
+      "sku": "ROP-0117",
+      "fechaIngreso": "2026-09-30"
+    },
+    {
+      "id": "118",
+      "nombre": "Pantalón deportivo Café",
+      "descripcion": "Pantalón deportivo en color café, de la colección Horizonte. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 29990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+118",
+      "stock": 51,
+      "destacado": false,
+      "marca": "Horizonte",
+      "color": "Café",
+      "sku": "ROP-0118",
+      "fechaIngreso": "2026-10-03"
+    },
+    {
+      "id": "119",
+      "nombre": "Polerón fitness Crema",
+      "descripcion": "Polerón fitness en color crema, de la colección Norte Urbano. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 39990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+119",
+      "stock": 22,
+      "destacado": true,
+      "marca": "Norte Urbano",
+      "color": "Crema",
+      "sku": "ROP-0119",
+      "fechaIngreso": "2026-10-06"
+    },
+    {
+      "id": "120",
+      "nombre": "Conjunto deportivo Azul marino",
+      "descripcion": "Conjunto deportivo en color azul marino, de la colección Línea Base. Prenda pensada para uso diario, con estilo versátil y acabado cómodo.",
+      "precio": 12990,
+      "categoria": "Ropa deportiva",
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+120",
+      "stock": 31,
+      "destacado": false,
+      "marca": "Línea Base",
+      "color": "Azul marino",
+      "sku": "ROP-0120",
+      "fechaIngreso": "2026-10-09"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "1",
+      "cliente": "Camila Muñoz",
+      "correo": "camila.muñoz1@example.com",
+      "direccion": "Calle Ejemplo 107, Antofagasta",
+      "productos": [
+        {
+          "productoId": "20",
+          "nombre": "Camisa textura Verde oliva",
+          "talla": "S",
+          "cantidad": 2,
+          "precioUnitario": 15990,
+          "subtotal": 31980
+        },
+        {
+          "productoId": "56",
+          "nombre": "Chaqueta varsity Café",
+          "talla": "XL",
+          "cantidad": 1,
+          "precioUnitario": 29990,
+          "subtotal": 29990
+        },
+        {
+          "productoId": "5",
+          "nombre": "Polera manga larga Negro",
+          "talla": "S",
+          "cantidad": 1,
+          "precioUnitario": 15990,
+          "subtotal": 15990
+        }
+      ],
+      "total": 77960,
+      "fecha": "2026-09-03T05:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "2",
+      "cliente": "Martín Morales",
+      "correo": "martin.morales2@example.com",
+      "direccion": "Calle Ejemplo 114, Antofagasta",
+      "productos": [
+        {
+          "productoId": "111",
+          "nombre": "Calza deportiva Crema",
+          "talla": "L",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        }
+      ],
+      "total": 39980,
+      "fecha": "2026-09-05T01:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "3",
+      "cliente": "Valentina Soto",
+      "correo": "valentina.soto3@example.com",
+      "direccion": "Calle Ejemplo 121, Antofagasta",
+      "productos": [
+        {
+          "productoId": "78",
+          "nombre": "Falda pareo Verde oliva",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 34990,
+          "subtotal": 69980
+        },
+        {
+          "productoId": "42",
+          "nombre": "Polerón crewneck Celeste",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 19990,
+          "subtotal": 19990
+        },
+        {
+          "productoId": "46",
+          "nombre": "Polerón estampado Celeste",
+          "talla": "XXL",
+          "cantidad": 1,
+          "precioUnitario": 39990,
+          "subtotal": 39990
+        },
+        {
+          "productoId": "72",
+          "nombre": "Falda denim Terracota",
+          "talla": "S",
+          "cantidad": 1,
+          "precioUnitario": 29990,
+          "subtotal": 29990
+        }
+      ],
+      "total": 159950,
+      "fecha": "2026-09-06T13:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "4",
+      "cliente": "Diego González",
+      "correo": "diego.gonzález4@example.com",
+      "direccion": "Calle Ejemplo 128, Antofagasta",
+      "productos": [
+        {
+          "productoId": "67",
+          "nombre": "Vestido tejido Negro",
+          "talla": "M",
+          "cantidad": 2,
+          "precioUnitario": 31990,
+          "subtotal": 63980
+        },
+        {
+          "productoId": "39",
+          "nombre": "Jeans bootcut Beige",
+          "talla": "36",
+          "cantidad": 2,
+          "precioUnitario": 26990,
+          "subtotal": 53980
+        },
+        {
+          "productoId": "87",
+          "nombre": "Short running Azul marino",
+          "talla": "XL",
+          "cantidad": 1,
+          "precioUnitario": 31990,
+          "subtotal": 31990
+        }
+      ],
+      "total": 149950,
+      "fecha": "2026-09-08T09:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "5",
+      "cliente": "Fernanda Contreras",
+      "correo": "fernanda.contreras5@example.com",
+      "direccion": "Calle Ejemplo 135, Antofagasta",
+      "productos": [
+        {
+          "productoId": "42",
+          "nombre": "Polerón crewneck Celeste",
+          "talla": "XL",
+          "cantidad": 1,
+          "precioUnitario": 19990,
+          "subtotal": 19990
+        },
+        {
+          "productoId": "71",
+          "nombre": "Falda plisada Celeste",
+          "talla": "XS",
+          "cantidad": 1,
+          "precioUnitario": 26990,
+          "subtotal": 26990
+        },
+        {
+          "productoId": "108",
+          "nombre": "Calcetines pack Celeste",
+          "talla": "Única",
+          "cantidad": 2,
+          "precioUnitario": 11990,
+          "subtotal": 23980
+        },
+        {
+          "productoId": "98",
+          "nombre": "Zapatillas training Burdeo",
+          "talla": "42",
+          "cantidad": 1,
+          "precioUnitario": 39990,
+          "subtotal": 39990
+        }
+      ],
+      "total": 110950,
+      "fecha": "2026-09-10T05:00:00",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "6",
+      "cliente": "Sebastián Vargas",
+      "correo": "sebastian.vargas6@example.com",
+      "direccion": "Calle Ejemplo 142, Antofagasta",
+      "productos": [
+        {
+          "productoId": "99",
+          "nombre": "Zapatillas clásicas Rosa",
+          "talla": "39",
+          "cantidad": 2,
+          "precioUnitario": 49990,
+          "subtotal": 99980
+        },
+        {
+          "productoId": "56",
+          "nombre": "Chaqueta varsity Café",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 29990,
+          "subtotal": 59980
+        },
+        {
+          "productoId": "58",
+          "nombre": "Chaqueta de paño Azul marino",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 49990,
+          "subtotal": 99980
+        },
+        {
+          "productoId": "46",
+          "nombre": "Polerón estampado Celeste",
+          "talla": "M",
+          "cantidad": 2,
+          "precioUnitario": 39990,
+          "subtotal": 79980
+        }
+      ],
+      "total": 339920,
+      "fecha": "2026-09-11T16:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "7",
+      "cliente": "Catalina Pérez",
+      "correo": "catalina.pérez7@example.com",
+      "direccion": "Calle Ejemplo 149, Antofagasta",
+      "productos": [
+        {
+          "productoId": "87",
+          "nombre": "Short running Azul marino",
+          "talla": "M",
+          "cantidad": 1,
+          "precioUnitario": 31990,
+          "subtotal": 31990
+        },
+        {
+          "productoId": "91",
+          "nombre": "Zapatillas urbanas Rosa",
+          "talla": "39",
+          "cantidad": 2,
+          "precioUnitario": 71990,
+          "subtotal": 143980
+        }
+      ],
+      "total": 175970,
+      "fecha": "2026-09-13T12:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "8",
+      "cliente": "Matías Silva",
+      "correo": "matias.silva8@example.com",
+      "direccion": "Calle Ejemplo 156, Antofagasta",
+      "productos": [
+        {
+          "productoId": "14",
+          "nombre": "Camisa manga corta Terracota",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 34990,
+          "subtotal": 69980
+        },
+        {
+          "productoId": "97",
+          "nombre": "Zapatillas chunky Beige",
+          "talla": "42",
+          "cantidad": 2,
+          "precioUnitario": 31990,
+          "subtotal": 63980
+        }
+      ],
+      "total": 133960,
+      "fecha": "2026-09-15T00:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "9",
+      "cliente": "Sofía Torres",
+      "correo": "sofia.torres9@example.com",
+      "direccion": "Calle Ejemplo 163, Antofagasta",
+      "productos": [
+        {
+          "productoId": "27",
+          "nombre": "Pantalón gabardina Café",
+          "talla": "40",
+          "cantidad": 1,
+          "precioUnitario": 36990,
+          "subtotal": 36990
+        }
+      ],
+      "total": 36990,
+      "fecha": "2026-09-16T20:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "10",
+      "cliente": "Tomás Rojas",
+      "correo": "tomas.rojas10@example.com",
+      "direccion": "Calle Ejemplo 170, Antofagasta",
+      "productos": [
+        {
+          "productoId": "7",
+          "nombre": "Polera rayada Burdeo",
+          "talla": "XL",
+          "cantidad": 1,
+          "precioUnitario": 11990,
+          "subtotal": 11990
+        },
+        {
+          "productoId": "66",
+          "nombre": "Vestido largo Rosa",
+          "talla": "S",
+          "cantidad": 1,
+          "precioUnitario": 24990,
+          "subtotal": 24990
+        },
+        {
+          "productoId": "90",
+          "nombre": "Short paperbag Crema",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        },
+        {
+          "productoId": "8",
+          "nombre": "Polera pique Rosa",
+          "talla": "M",
+          "cantidad": 2,
+          "precioUnitario": 12990,
+          "subtotal": 25980
+        }
+      ],
+      "total": 102940,
+      "fecha": "2026-09-18T16:00:00",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "11",
+      "cliente": "Antonia Muñoz",
+      "correo": "antonia.muñoz11@example.com",
+      "direccion": "Calle Ejemplo 177, Antofagasta",
+      "productos": [
+        {
+          "productoId": "117",
+          "nombre": "Sudadera training Gris",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 24990,
+          "subtotal": 49980
+        },
+        {
+          "productoId": "102",
+          "nombre": "Gorra clásica Blanco",
+          "talla": "Única",
+          "cantidad": 1,
+          "precioUnitario": 8990,
+          "subtotal": 8990
+        }
+      ],
+      "total": 58970,
+      "fecha": "2026-09-20T03:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "12",
+      "cliente": "Ignacio Morales",
+      "correo": "ignacio.morales12@example.com",
+      "direccion": "Calle Ejemplo 184, Antofagasta",
+      "productos": [
+        {
+          "productoId": "66",
+          "nombre": "Vestido largo Rosa",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 24990,
+          "subtotal": 24990
+        }
+      ],
+      "total": 24990,
+      "fecha": "2026-09-21T23:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "13",
+      "cliente": "Javiera Soto",
+      "correo": "javiera.soto13@example.com",
+      "direccion": "Calle Ejemplo 191, Antofagasta",
+      "productos": [
+        {
+          "productoId": "18",
+          "nombre": "Camisa oversize Terracota",
+          "talla": "M",
+          "cantidad": 2,
+          "precioUnitario": 29990,
+          "subtotal": 59980
+        }
+      ],
+      "total": 59980,
+      "fecha": "2026-09-23T19:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "14",
+      "cliente": "Nicolás González",
+      "correo": "nicolas.gonzález14@example.com",
+      "direccion": "Calle Ejemplo 198, Antofagasta",
+      "productos": [
+        {
+          "productoId": "109",
+          "nombre": "Billetera compacta Terracota",
+          "talla": "Única",
+          "cantidad": 1,
+          "precioUnitario": 15990,
+          "subtotal": 15990
+        },
+        {
+          "productoId": "68",
+          "nombre": "Vestido cruzado Beige",
+          "talla": "XS",
+          "cantidad": 1,
+          "precioUnitario": 34990,
+          "subtotal": 34990
+        },
+        {
+          "productoId": "33",
+          "nombre": "Jeans relaxed Rosa",
+          "talla": "34",
+          "cantidad": 1,
+          "precioUnitario": 21990,
+          "subtotal": 21990
+        }
+      ],
+      "total": 72970,
+      "fecha": "2026-09-25T07:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "15",
+      "cliente": "Isidora Contreras",
+      "correo": "isidora.contreras15@example.com",
+      "direccion": "Calle Ejemplo 205, Antofagasta",
+      "productos": [
+        {
+          "productoId": "120",
+          "nombre": "Conjunto deportivo Azul marino",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 12990,
+          "subtotal": 25980
+        },
+        {
+          "productoId": "85",
+          "nombre": "Short deportivo Café",
+          "talla": "S",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        },
+        {
+          "productoId": "30",
+          "nombre": "Pantalón técnico Gris",
+          "talla": "40",
+          "cantidad": 2,
+          "precioUnitario": 24990,
+          "subtotal": 49980
+        }
+      ],
+      "total": 115940,
+      "fecha": "2026-09-27T03:00:00",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "16",
+      "cliente": "Benjamín Vargas",
+      "correo": "benjamin.vargas16@example.com",
+      "direccion": "Calle Ejemplo 212, Antofagasta",
+      "productos": [
+        {
+          "productoId": "85",
+          "nombre": "Short deportivo Café",
+          "talla": "S",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        },
+        {
+          "productoId": "84",
+          "nombre": "Short lino Gris",
+          "talla": "S",
+          "cantidad": 1,
+          "precioUnitario": 15990,
+          "subtotal": 15990
+        },
+        {
+          "productoId": "24",
+          "nombre": "Pantalón wide leg Crema",
+          "talla": "42",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        },
+        {
+          "productoId": "27",
+          "nombre": "Pantalón gabardina Café",
+          "talla": "40",
+          "cantidad": 2,
+          "precioUnitario": 36990,
+          "subtotal": 73980
+        }
+      ],
+      "total": 169930,
+      "fecha": "2026-09-28T14:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "17",
+      "cliente": "Daniela Pérez",
+      "correo": "daniela.pérez17@example.com",
+      "direccion": "Calle Ejemplo 219, Antofagasta",
+      "productos": [
+        {
+          "productoId": "52",
+          "nombre": "Chaqueta bomber Café",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 39990,
+          "subtotal": 79980
+        },
+        {
+          "productoId": "92",
+          "nombre": "Zapatillas retro Negro",
+          "talla": "35",
+          "cantidad": 1,
+          "precioUnitario": 29990,
+          "subtotal": 29990
+        }
+      ],
+      "total": 109970,
+      "fecha": "2026-09-30T10:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "18",
+      "cliente": "Felipe Silva",
+      "correo": "felipe.silva18@example.com",
+      "direccion": "Calle Ejemplo 226, Antofagasta",
+      "productos": [
+        {
+          "productoId": "53",
+          "nombre": "Chaqueta acolchada Crema",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 49990,
+          "subtotal": 99980
+        }
+      ],
+      "total": 99980,
+      "fecha": "2026-10-02T06:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "19",
+      "cliente": "Constanza Torres",
+      "correo": "constanza.torres19@example.com",
+      "direccion": "Calle Ejemplo 233, Antofagasta",
+      "productos": [
+        {
+          "productoId": "96",
+          "nombre": "Zapatillas minimalistas Negro",
+          "talla": "37",
+          "cantidad": 1,
+          "precioUnitario": 69990,
+          "subtotal": 69990
+        },
+        {
+          "productoId": "111",
+          "nombre": "Calza deportiva Crema",
+          "talla": "XL",
+          "cantidad": 1,
+          "precioUnitario": 19990,
+          "subtotal": 19990
+        },
+        {
+          "productoId": "35",
+          "nombre": "Jeans wide leg Beige",
+          "talla": "42",
+          "cantidad": 1,
+          "precioUnitario": 29990,
+          "subtotal": 29990
+        }
+      ],
+      "total": 119970,
+      "fecha": "2026-10-03T18:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "20",
+      "cliente": "Gabriel Rojas",
+      "correo": "gabriel.rojas20@example.com",
+      "direccion": "Calle Ejemplo 240, Antofagasta",
+      "productos": [
+        {
+          "productoId": "4",
+          "nombre": "Polera cuello V Rosa",
+          "talla": "M",
+          "cantidad": 1,
+          "precioUnitario": 14990,
+          "subtotal": 14990
+        },
+        {
+          "productoId": "118",
+          "nombre": "Pantalón deportivo Café",
+          "talla": "M",
+          "cantidad": 2,
+          "precioUnitario": 29990,
+          "subtotal": 59980
+        },
+        {
+          "productoId": "51",
+          "nombre": "Chaqueta denim Gris",
+          "talla": "S",
+          "cantidad": 1,
+          "precioUnitario": 31990,
+          "subtotal": 31990
+        }
+      ],
+      "total": 106960,
+      "fecha": "2026-10-05T14:00:00",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "21",
+      "cliente": "Amanda Muñoz",
+      "correo": "amanda.muñoz21@example.com",
+      "direccion": "Calle Ejemplo 247, Antofagasta",
+      "productos": [
+        {
+          "productoId": "100",
+          "nombre": "Zapatillas plataforma Negro",
+          "talla": "42",
+          "cantidad": 1,
+          "precioUnitario": 59990,
+          "subtotal": 59990
+        }
+      ],
+      "total": 59990,
+      "fecha": "2026-10-07T09:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "22",
+      "cliente": "Vicente Morales",
+      "correo": "vicente.morales22@example.com",
+      "direccion": "Calle Ejemplo 254, Antofagasta",
+      "productos": [
+        {
+          "productoId": "80",
+          "nombre": "Falda A-line Terracota",
+          "talla": "S",
+          "cantidad": 1,
+          "precioUnitario": 19990,
+          "subtotal": 19990
+        },
+        {
+          "productoId": "29",
+          "nombre": "Pantalón tapered Azul marino",
+          "talla": "34",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        },
+        {
+          "productoId": "2",
+          "nombre": "Polera oversize Beige",
+          "talla": "L",
+          "cantidad": 2,
+          "precioUnitario": 9990,
+          "subtotal": 19980
+        }
+      ],
+      "total": 79950,
+      "fecha": "2026-10-08T21:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "23",
+      "cliente": "Francisca Soto",
+      "correo": "francisca.soto23@example.com",
+      "direccion": "Calle Ejemplo 261, Antofagasta",
+      "productos": [
+        {
+          "productoId": "23",
+          "nombre": "Pantalón sastrero Café",
+          "talla": "36",
+          "cantidad": 1,
+          "precioUnitario": 39990,
+          "subtotal": 39990
+        },
+        {
+          "productoId": "34",
+          "nombre": "Jeans mom fit Negro",
+          "talla": "40",
+          "cantidad": 1,
+          "precioUnitario": 26990,
+          "subtotal": 26990
+        },
+        {
+          "productoId": "1",
+          "nombre": "Polera básica algodón Negro",
+          "talla": "XXL",
+          "cantidad": 2,
+          "precioUnitario": 9990,
+          "subtotal": 19980
+        },
+        {
+          "productoId": "32",
+          "nombre": "Jeans skinny Burdeo",
+          "talla": "40",
+          "cantidad": 2,
+          "precioUnitario": 39990,
+          "subtotal": 79980
+        }
+      ],
+      "total": 166940,
+      "fecha": "2026-10-10T17:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "24",
+      "cliente": "Joaquín González",
+      "correo": "joaquin.gonzález24@example.com",
+      "direccion": "Calle Ejemplo 268, Antofagasta",
+      "productos": [
+        {
+          "productoId": "21",
+          "nombre": "Pantalón cargo Azul marino",
+          "talla": "46",
+          "cantidad": 2,
+          "precioUnitario": 31990,
+          "subtotal": 63980
+        },
+        {
+          "productoId": "52",
+          "nombre": "Chaqueta bomber Café",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 39990,
+          "subtotal": 79980
+        }
+      ],
+      "total": 143960,
+      "fecha": "2026-10-12T05:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "25",
+      "cliente": "Paula Contreras",
+      "correo": "paula.contreras25@example.com",
+      "direccion": "Calle Ejemplo 275, Antofagasta",
+      "productos": [
+        {
+          "productoId": "43",
+          "nombre": "Polerón cierre completo Terracota",
+          "talla": "XXL",
+          "cantidad": 2,
+          "precioUnitario": 24990,
+          "subtotal": 49980
+        }
+      ],
+      "total": 49980,
+      "fecha": "2026-10-14T01:00:00",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "26",
+      "cliente": "Cristóbal Vargas",
+      "correo": "cristobal.vargas26@example.com",
+      "direccion": "Calle Ejemplo 282, Antofagasta",
+      "productos": [
+        {
+          "productoId": "10",
+          "nombre": "Polera gráfica Beige",
+          "talla": "L",
+          "cantidad": 2,
+          "precioUnitario": 15990,
+          "subtotal": 31980
+        },
+        {
+          "productoId": "73",
+          "nombre": "Falda midi Blanco",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 34990,
+          "subtotal": 34990
+        },
+        {
+          "productoId": "113",
+          "nombre": "Polera dry fit Gris",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 29990,
+          "subtotal": 59980
+        }
+      ],
+      "total": 126950,
+      "fecha": "2026-10-15T20:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "27",
+      "cliente": "Josefa Pérez",
+      "correo": "josefa.pérez27@example.com",
+      "direccion": "Calle Ejemplo 289, Antofagasta",
+      "productos": [
+        {
+          "productoId": "88",
+          "nombre": "Short relaxed Gris",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 12990,
+          "subtotal": 25980
+        },
+        {
+          "productoId": "119",
+          "nombre": "Polerón fitness Crema",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 39990,
+          "subtotal": 39990
+        }
+      ],
+      "total": 65970,
+      "fecha": "2026-10-17T08:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "28",
+      "cliente": "Emilia Silva",
+      "correo": "emilia.silva28@example.com",
+      "direccion": "Calle Ejemplo 296, Antofagasta",
+      "productos": [
+        {
+          "productoId": "92",
+          "nombre": "Zapatillas retro Negro",
+          "talla": "38",
+          "cantidad": 1,
+          "precioUnitario": 29990,
+          "subtotal": 29990
+        }
+      ],
+      "total": 29990,
+      "fecha": "2026-10-19T04:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "29",
+      "cliente": "Renato Torres",
+      "correo": "renato.torres29@example.com",
+      "direccion": "Calle Ejemplo 303, Antofagasta",
+      "productos": [
+        {
+          "productoId": "30",
+          "nombre": "Pantalón técnico Gris",
+          "talla": "36",
+          "cantidad": 1,
+          "precioUnitario": 24990,
+          "subtotal": 24990
+        },
+        {
+          "productoId": "87",
+          "nombre": "Short running Azul marino",
+          "talla": "M",
+          "cantidad": 2,
+          "precioUnitario": 31990,
+          "subtotal": 63980
+        },
+        {
+          "productoId": "66",
+          "nombre": "Vestido largo Rosa",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 24990,
+          "subtotal": 24990
+        }
+      ],
+      "total": 113960,
+      "fecha": "2026-10-21T00:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "30",
+      "cliente": "Trinidad Rojas",
+      "correo": "trinidad.rojas30@example.com",
+      "direccion": "Calle Ejemplo 310, Antofagasta",
+      "productos": [
+        {
+          "productoId": "68",
+          "nombre": "Vestido cruzado Beige",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 34990,
+          "subtotal": 69980
+        },
+        {
+          "productoId": "12",
+          "nombre": "Camisa Oxford Verde oliva",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 24990,
+          "subtotal": 24990
+        },
+        {
+          "productoId": "46",
+          "nombre": "Polerón estampado Celeste",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 39990,
+          "subtotal": 79980
+        },
+        {
+          "productoId": "70",
+          "nombre": "Vestido de lino Rosa",
+          "talla": "S",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        }
+      ],
+      "total": 214930,
+      "fecha": "2026-10-22T12:00:00",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "31",
+      "cliente": "Daniel Muñoz",
+      "correo": "daniel.muñoz31@example.com",
+      "direccion": "Calle Ejemplo 317, Antofagasta",
+      "productos": [
+        {
+          "productoId": "35",
+          "nombre": "Jeans wide leg Beige",
+          "talla": "34",
+          "cantidad": 2,
+          "precioUnitario": 29990,
+          "subtotal": 59980
+        }
+      ],
+      "total": 59980,
+      "fecha": "2026-10-24T07:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "32",
+      "cliente": "Florencia Morales",
+      "correo": "florencia.morales32@example.com",
+      "direccion": "Calle Ejemplo 324, Antofagasta",
+      "productos": [
+        {
+          "productoId": "4",
+          "nombre": "Polera cuello V Rosa",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 14990,
+          "subtotal": 29980
+        },
+        {
+          "productoId": "43",
+          "nombre": "Polerón cierre completo Terracota",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 24990,
+          "subtotal": 49980
+        }
+      ],
+      "total": 79960,
+      "fecha": "2026-10-25T19:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "33",
+      "cliente": "Maximiliano Soto",
+      "correo": "maximiliano.soto33@example.com",
+      "direccion": "Calle Ejemplo 331, Antofagasta",
+      "productos": [
+        {
+          "productoId": "116",
+          "nombre": "Short training Azul marino",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 17990,
+          "subtotal": 17990
+        }
+      ],
+      "total": 17990,
+      "fecha": "2026-10-27T15:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "34",
+      "cliente": "Maite González",
+      "correo": "maite.gonzález34@example.com",
+      "direccion": "Calle Ejemplo 338, Antofagasta",
+      "productos": [
+        {
+          "productoId": "106",
+          "nombre": "Mochila urbana Blanco",
+          "talla": "Única",
+          "cantidad": 2,
+          "precioUnitario": 5990,
+          "subtotal": 11980
+        },
+        {
+          "productoId": "11",
+          "nombre": "Camisa lino Blanco",
+          "talla": "L",
+          "cantidad": 2,
+          "precioUnitario": 21990,
+          "subtotal": 43980
+        }
+      ],
+      "total": 55960,
+      "fecha": "2026-10-29T11:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "35",
+      "cliente": "Lucas Contreras",
+      "correo": "lucas.contreras35@example.com",
+      "direccion": "Calle Ejemplo 345, Antofagasta",
+      "productos": [
+        {
+          "productoId": "13",
+          "nombre": "Camisa denim Celeste",
+          "talla": "M",
+          "cantidad": 1,
+          "precioUnitario": 29990,
+          "subtotal": 29990
+        },
+        {
+          "productoId": "104",
+          "nombre": "Cinturón cuero sintético Celeste",
+          "talla": "Única",
+          "cantidad": 2,
+          "precioUnitario": 15990,
+          "subtotal": 31980
+        },
+        {
+          "productoId": "7",
+          "nombre": "Polera rayada Burdeo",
+          "talla": "S",
+          "cantidad": 2,
+          "precioUnitario": 11990,
+          "subtotal": 23980
+        }
+      ],
+      "total": 85950,
+      "fecha": "2026-10-30T23:00:00",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "36",
+      "cliente": "Agustina Vargas",
+      "correo": "agustina.vargas36@example.com",
+      "direccion": "Calle Ejemplo 352, Antofagasta",
+      "productos": [
+        {
+          "productoId": "43",
+          "nombre": "Polerón cierre completo Terracota",
+          "talla": "XL",
+          "cantidad": 2,
+          "precioUnitario": 24990,
+          "subtotal": 49980
+        },
+        {
+          "productoId": "84",
+          "nombre": "Short lino Gris",
+          "talla": "L",
+          "cantidad": 2,
+          "precioUnitario": 15990,
+          "subtotal": 31980
+        },
+        {
+          "productoId": "48",
+          "nombre": "Polerón básico Blanco",
+          "talla": "L",
+          "cantidad": 1,
+          "precioUnitario": 24990,
+          "subtotal": 24990
+        }
+      ],
+      "total": 106950,
+      "fecha": "2026-11-01T18:48:00",
+      "estado": "Confirmado"
+    },
+    {
+      "id": "37",
+      "cliente": "Álvaro Pérez",
+      "correo": "alvaro.pérez37@example.com",
+      "direccion": "Calle Ejemplo 359, Antofagasta",
+      "productos": [
+        {
+          "productoId": "27",
+          "nombre": "Pantalón gabardina Café",
+          "talla": "42",
+          "cantidad": 1,
+          "precioUnitario": 36990,
+          "subtotal": 36990
+        },
+        {
+          "productoId": "33",
+          "nombre": "Jeans relaxed Rosa",
+          "talla": "38",
+          "cantidad": 1,
+          "precioUnitario": 21990,
+          "subtotal": 21990
+        },
+        {
+          "productoId": "75",
+          "nombre": "Falda cargo Celeste",
+          "talla": "M",
+          "cantidad": 1,
+          "precioUnitario": 19990,
+          "subtotal": 19990
+        },
+        {
+          "productoId": "60",
+          "nombre": "Chaqueta ligera Café",
+          "talla": "S",
+          "cantidad": 2,
+          "precioUnitario": 69990,
+          "subtotal": 139980
+        }
+      ],
+      "total": 218950,
+      "fecha": "2026-11-03T14:36:00",
+      "estado": "En preparación"
+    },
+    {
+      "id": "38",
+      "cliente": "Josefina Silva",
+      "correo": "josefina.silva38@example.com",
+      "direccion": "Calle Ejemplo 366, Antofagasta",
+      "productos": [
+        {
+          "productoId": "98",
+          "nombre": "Zapatillas training Burdeo",
+          "talla": "43",
+          "cantidad": 1,
+          "precioUnitario": 39990,
+          "subtotal": 39990
+        },
+        {
+          "productoId": "105",
+          "nombre": "Bolso tote Terracota",
+          "talla": "Única",
+          "cantidad": 2,
+          "precioUnitario": 19990,
+          "subtotal": 39980
+        },
+        {
+          "productoId": "5",
+          "nombre": "Polera manga larga Negro",
+          "talla": "XS",
+          "cantidad": 1,
+          "precioUnitario": 15990,
+          "subtotal": 15990
+        }
+      ],
+      "total": 95960,
+      "fecha": "2026-11-05T02:24:00",
+      "estado": "Enviado"
+    },
+    {
+      "id": "39",
+      "cliente": "Simón Torres",
+      "correo": "simon.torres39@example.com",
+      "direccion": "Calle Ejemplo 373, Antofagasta",
+      "productos": [
+        {
+          "productoId": "78",
+          "nombre": "Falda pareo Verde oliva",
+          "talla": "M",
+          "cantidad": 1,
+          "precioUnitario": 34990,
+          "subtotal": 34990
+        },
+        {
+          "productoId": "84",
+          "nombre": "Short lino Gris",
+          "talla": "XL",
+          "cantidad": 1,
+          "precioUnitario": 15990,
+          "subtotal": 15990
+        },
+        {
+          "productoId": "33",
+          "nombre": "Jeans relaxed Rosa",
+          "talla": "36",
+          "cantidad": 2,
+          "precioUnitario": 21990,
+          "subtotal": 43980
+        }
+      ],
+      "total": 94960,
+      "fecha": "2026-11-06T22:12:00",
+      "estado": "Entregado"
+    },
+    {
+      "id": "40",
+      "cliente": "Camila Rojas",
+      "correo": "camila.rojas40@example.com",
+      "direccion": "Calle Ejemplo 380, Antofagasta",
+      "productos": [
+        {
+          "productoId": "46",
+          "nombre": "Polerón estampado Celeste",
+          "talla": "M",
+          "cantidad": 1,
+          "precioUnitario": 39990,
+          "subtotal": 39990
+        },
+        {
+          "productoId": "104",
+          "nombre": "Cinturón cuero sintético Celeste",
+          "talla": "Única",
+          "cantidad": 2,
+          "precioUnitario": 15990,
+          "subtotal": 31980
+        },
+        {
+          "productoId": "59",
+          "nombre": "Chaqueta utility Gris",
+          "talla": "XS",
+          "cantidad": 2,
+          "precioUnitario": 59990,
+          "subtotal": 119980
+        }
+      ],
+      "total": 191950,
+      "fecha": "2026-11-08T10:00:00",
+      "estado": "Pendiente"
+    }
+  ]
+}
