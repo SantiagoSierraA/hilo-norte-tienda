@@ -6,8 +6,8 @@ import { AddToCart } from "@/features/productos/components/AddToCart";
 import { StockBadge } from "@/features/productos/components/StockBadge";
 import { obtenerProducto } from "@/features/productos/services/productos";
 import { formatearPrecio } from "@/lib/format";
+import { textoAlternativo } from "@/features/productos/filtros";
 
-// Metadatos dinámicos: el título y la descripción salen del producto (SEO por página).
 export async function generateMetadata({ params }: PageProps<"/productos/[id]">): Promise<Metadata> {
   const { id } = await params;
   const producto = await obtenerProducto(id);
@@ -19,7 +19,6 @@ export async function generateMetadata({ params }: PageProps<"/productos/[id]">)
   };
 }
 
-// Ruta dinámica /productos/[id], renderizada en el servidor con datos frescos de la API.
 export default async function ProductoPage({ params }: PageProps<"/productos/[id]">) {
   const { id } = await params;
   const producto = await obtenerProducto(id);
@@ -51,7 +50,7 @@ export default async function ProductoPage({ params }: PageProps<"/productos/[id
         <div className="relative aspect-[3/4] overflow-hidden rounded-3xl bg-salitre">
           <Image
             src={producto.imagen}
-            alt={`${producto.nombre}, ${producto.categoria.toLowerCase()} color ${producto.color.toLowerCase()}`}
+            alt={textoAlternativo(producto)}
             fill
             priority
             sizes="(min-width: 768px) 50vw, 100vw"
