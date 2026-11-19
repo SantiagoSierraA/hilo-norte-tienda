@@ -1,5 +1,5 @@
-import { api, ApiError } from "@/lib/api";
-import type { Categoria, Producto } from "@/types";
+import { api, ApiError, siguienteId } from "@/lib/api";
+import type { Categoria, Producto, ProductoInput } from "@/types";
 
 export function obtenerProductos() {
   return api.get<Producto[]>("/productos");
@@ -9,7 +9,6 @@ export function obtenerDestacados() {
   return api.get<Producto[]>("/productos?destacado=true");
 }
 
-/** Devuelve null si el producto no existe, para mostrar la página 404. */
 export async function obtenerProducto(id: string) {
   try {
     return await api.get<Producto>(`/productos/${encodeURIComponent(id)}`);
@@ -25,4 +24,21 @@ export function obtenerCategorias() {
 
 export function actualizarStock(id: string, stock: number) {
   return api.patch<Producto>(`/productos/${encodeURIComponent(id)}`, { stock });
+}
+
+export async function crearProducto(datos: ProductoInput) {
+  const id = siguienteId(await obtenerProductos());
+  return api.post<Producto>("/productos", { id, ...datos });
+}
+
+export function actualizarProducto(id: string, datos: ProductoInput) {
+  return api.put<Producto>(`/productos/${encodeURIComponent(id)}`, { id, ...datos });
+}
+
+export function cambiarDestacado(id: string, destacado: boolean) {
+  return api.patch<Producto>(`/productos/${encodeURIComponent(id)}`, { destacado });
+}
+
+export function eliminarProducto(id: string) {
+  return api.delete(`/productos/${encodeURIComponent(id)}`);
 }

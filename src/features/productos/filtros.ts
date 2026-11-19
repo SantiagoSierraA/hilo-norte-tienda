@@ -12,7 +12,6 @@ export interface Filtros {
 
 export const FILTROS_VACIOS: Filtros = { q: "", categoria: "", talla: "", disponible: false, orden: "" };
 
-/** Lee los filtros desde los query params de la URL (?q=&categoria=&talla=&disponible=&orden=). */
 export function filtrosDesdeParams(params: Record<string, string | string[] | undefined>): Filtros {
   const texto = (clave: string) => {
     const valor = params[clave];
@@ -28,12 +27,10 @@ export function filtrosDesdeParams(params: Record<string, string | string[] | un
   };
 }
 
-/** Quita tildes y mayúsculas para que "polerón" encuentre "Poleron". */
 function normalizar(texto: string) {
   return texto.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
 
-/** Aplica todos los filtros a la vez y luego ordena. No modifica el arreglo original. */
 export function filtrarProductos(productos: Producto[], filtros: Filtros): Producto[] {
   const busqueda = normalizar(filtros.q.trim());
 
@@ -52,7 +49,6 @@ export function filtrarProductos(productos: Producto[], filtros: Filtros): Produ
 
 const ORDEN_TALLAS = ["XS", "S", "M", "L", "XL", "XXL"];
 
-/** Tallas presentes en el catálogo: primero letras, luego números y al final "Única". */
 export function tallasDisponibles(productos: Producto[]): string[] {
   const tallas = [...new Set(productos.flatMap((producto) => producto.tallas))];
   const peso = (talla: string) => {
@@ -62,4 +58,9 @@ export function tallasDisponibles(productos: Producto[]): string[] {
     return Number.isNaN(numero) ? 1000 : 100 + numero;
   };
   return tallas.sort((a, b) => peso(a) - peso(b));
+}
+
+export function textoAlternativo(producto: Producto): string {
+  const color = producto.color.trim() ? ` color ${producto.color.toLowerCase()}` : "";
+  return `${producto.nombre}, ${producto.categoria.toLowerCase()}${color}`;
 }

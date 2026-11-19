@@ -1,17 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import { formatearPrecio } from "@/lib/format";
+import { textoAlternativo } from "@/features/productos/filtros";
 import type { Producto } from "@/types";
 import { StockBadge } from "./StockBadge";
 
-/** Tarjeta reutilizable del catálogo y de la portada. */
 export function ProductCard({ producto }: { producto: Producto }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-tinta/10 bg-white transition-shadow hover:shadow-lg">
       <div className="relative aspect-[3/4] bg-salitre">
         <Image
           src={producto.imagen}
-          alt={`${producto.nombre}, ${producto.categoria.toLowerCase()} color ${producto.color.toLowerCase()}`}
+          alt={textoAlternativo(producto)}
           fill
           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
           className={`object-cover ${producto.stock <= 0 ? "opacity-60 grayscale" : ""}`}
