@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    // Las imágenes de db.json vienen de placehold.co; el admin puede usar otra URL https.
+    // Las imágenes de db.json vienen de Unsplash; el admin puede usar otra URL https.
     remotePatterns: [{ protocol: "https", hostname: "**" }],
   },
   turbopack: {

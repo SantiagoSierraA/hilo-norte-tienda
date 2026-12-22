@@ -76,7 +76,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+001",
+      "imagen": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 16,
       "destacado": true,
       "marca": "Norte Urbano",
@@ -98,7 +98,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+002",
+      "imagen": "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 53,
       "destacado": false,
       "marca": "Línea Base",
@@ -120,7 +120,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+003",
+      "imagen": "https://images.unsplash.com/photo-1759572095384-1a7e646d0d4f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 35,
       "destacado": false,
       "marca": "Cumbre",
@@ -142,7 +142,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+004",
+      "imagen": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 16,
       "destacado": false,
       "marca": "Aura Studio",
@@ -164,7 +164,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+005",
+      "imagen": "https://images.unsplash.com/photo-1618354691551-44de113f0164?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 27,
       "destacado": false,
       "marca": "Bahía",
@@ -186,7 +186,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+006",
+      "imagen": "https://images.unsplash.com/photo-1722310752951-4d459d28c678?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 55,
       "destacado": false,
       "marca": "Distrito 21",
@@ -208,7 +208,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+007",
+      "imagen": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 49,
       "destacado": true,
       "marca": "Trama",
@@ -230,7 +230,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+008",
+      "imagen": "https://images.unsplash.com/photo-1618354691438-25bc04584c23?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 59,
       "destacado": false,
       "marca": "Raíz",
@@ -252,7 +252,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+009",
+      "imagen": "https://images.unsplash.com/photo-1618677603286-0ec56cb6e1b5?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 18,
       "destacado": false,
       "marca": "Impulso",
@@ -274,7 +274,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+010",
+      "imagen": "https://images.unsplash.com/photo-1759572095329-1dcf9522762b?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 41,
       "destacado": false,
       "marca": "Horizonte",
@@ -295,7 +295,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+011",
+      "imagen": "https://images.unsplash.com/photo-1609709295948-17d77cb2a69b?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 10,
       "destacado": true,
       "marca": "Cumbre",
@@ -316,7 +316,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+012",
+      "imagen": "https://images.unsplash.com/photo-1611858447638-1113f15f7177?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 59,
       "destacado": false,
       "marca": "Aura Studio",
@@ -337,7 +337,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+013",
+      "imagen": "https://images.unsplash.com/photo-1619032209422-fc090f6a3f5f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 51,
       "destacado": false,
       "marca": "Bahía",
@@ -358,7 +358,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+014",
+      "imagen": "https://images.unsplash.com/photo-1647013629840-13c441a3221b?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 18,
       "destacado": true,
       "marca": "Distrito 21",
@@ -379,7 +379,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+015",
+      "imagen": "https://images.unsplash.com/photo-1715268724067-815084f10571?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 30,
       "destacado": false,
       "marca": "Trama",
@@ -400,7 +400,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+016",
+      "imagen": "https://images.unsplash.com/photo-1588795904317-2f4ab1a0a852?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 25,
       "destacado": false,
       "marca": "Raíz",
@@ -421,7 +421,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+017",
+      "imagen": "https://images.unsplash.com/photo-1715268724026-49d1b4b2a11d?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 14,
       "destacado": false,
       "marca": "Impulso",
@@ -442,7 +442,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+018",
+      "imagen": "https://images.unsplash.com/photo-1720514496595-dcf827d4377b?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 53,
       "destacado": false,
       "marca": "Horizonte",
@@ -463,7 +463,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+019",
+      "imagen": "https://images.unsplash.com/photo-1520923179278-ee25e25e09e4?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 0,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -484,7 +484,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+020",
+      "imagen": "https://images.unsplash.com/photo-1609709295948-17d77cb2a69b?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 33,
       "destacado": false,
       "marca": "Línea Base",
@@ -507,7 +507,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+021",
+      "imagen": "https://images.unsplash.com/photo-1789110519976-ea1f044db897?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 37,
       "destacado": true,
       "marca": "Bahía",
@@ -530,7 +530,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+022",
+      "imagen": "https://images.unsplash.com/photo-1493357335960-4583bfa6f8d9?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 16,
       "destacado": false,
       "marca": "Distrito 21",
@@ -553,7 +553,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+023",
+      "imagen": "https://images.unsplash.com/photo-1694447814836-c93ab70f7398?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 17,
       "destacado": false,
       "marca": "Trama",
@@ -576,7 +576,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+024",
+      "imagen": "https://images.unsplash.com/photo-1789110854083-e4752bded644?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 34,
       "destacado": false,
       "marca": "Raíz",
@@ -599,7 +599,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+025",
+      "imagen": "https://images.unsplash.com/photo-1789110853644-4403e0f1e5fe?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 30,
       "destacado": false,
       "marca": "Impulso",
@@ -622,7 +622,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+026",
+      "imagen": "https://images.unsplash.com/photo-1789110853738-8dcafd403aa4?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 30,
       "destacado": false,
       "marca": "Horizonte",
@@ -645,7 +645,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+027",
+      "imagen": "https://images.unsplash.com/photo-1649566650740-cb0a625e1b40?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 4,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -668,7 +668,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+028",
+      "imagen": "https://images.unsplash.com/photo-1551854838-212c50b4c184?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 36,
       "destacado": true,
       "marca": "Línea Base",
@@ -691,7 +691,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+029",
+      "imagen": "https://images.unsplash.com/photo-1648879441041-830c67c3c517?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 22,
       "destacado": false,
       "marca": "Cumbre",
@@ -714,7 +714,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+030",
+      "imagen": "https://images.unsplash.com/photo-1789110520143-9f54f069b43f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 8,
       "destacado": false,
       "marca": "Aura Studio",
@@ -737,7 +737,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+031",
+      "imagen": "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 36,
       "destacado": false,
       "marca": "Trama",
@@ -760,7 +760,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+032",
+      "imagen": "https://images.unsplash.com/photo-1773556663208-a03e86597258?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 47,
       "destacado": false,
       "marca": "Raíz",
@@ -783,7 +783,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+033",
+      "imagen": "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 58,
       "destacado": false,
       "marca": "Impulso",
@@ -806,7 +806,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+034",
+      "imagen": "https://images.unsplash.com/photo-1714729382668-7bc3bb261662?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 58,
       "destacado": false,
       "marca": "Horizonte",
@@ -829,7 +829,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+035",
+      "imagen": "https://images.unsplash.com/photo-1721637286605-ae9be19d681f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 18,
       "destacado": true,
       "marca": "Norte Urbano",
@@ -852,7 +852,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+036",
+      "imagen": "https://images.unsplash.com/photo-1777572551322-fc28510c25c9?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 45,
       "destacado": false,
       "marca": "Línea Base",
@@ -875,7 +875,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+037",
+      "imagen": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 10,
       "destacado": false,
       "marca": "Cumbre",
@@ -898,7 +898,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+038",
+      "imagen": "https://images.unsplash.com/photo-1787682912838-4d0edf47cfbe?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 0,
       "destacado": false,
       "marca": "Aura Studio",
@@ -921,7 +921,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+039",
+      "imagen": "https://images.unsplash.com/photo-1631112230741-446762ee05ac?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 24,
       "destacado": false,
       "marca": "Bahía",
@@ -944,7 +944,7 @@
         "44",
         "46"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+040",
+      "imagen": "https://images.unsplash.com/photo-1645859610425-f0f4177df5f0?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 49,
       "destacado": false,
       "marca": "Distrito 21",
@@ -966,7 +966,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+041",
+      "imagen": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 56,
       "destacado": true,
       "marca": "Impulso",
@@ -988,7 +988,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+042",
+      "imagen": "https://images.unsplash.com/photo-1757495404191-e94ed7e70046?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 37,
       "destacado": true,
       "marca": "Horizonte",
@@ -1010,7 +1010,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+043",
+      "imagen": "https://images.unsplash.com/photo-1579572331145-5e53b299c64e?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 4,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -1032,7 +1032,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+044",
+      "imagen": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 9,
       "destacado": false,
       "marca": "Línea Base",
@@ -1054,7 +1054,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+045",
+      "imagen": "https://images.unsplash.com/photo-1685354218016-3899c9ef79ad?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 42,
       "destacado": false,
       "marca": "Cumbre",
@@ -1076,7 +1076,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+046",
+      "imagen": "https://images.unsplash.com/photo-1680292783974-a9a336c10366?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 23,
       "destacado": false,
       "marca": "Aura Studio",
@@ -1098,7 +1098,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+047",
+      "imagen": "https://images.unsplash.com/photo-1609873814058-a8928924184a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 57,
       "destacado": false,
       "marca": "Bahía",
@@ -1120,7 +1120,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+048",
+      "imagen": "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 15,
       "destacado": false,
       "marca": "Distrito 21",
@@ -1142,7 +1142,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+049",
+      "imagen": "https://images.unsplash.com/photo-1601063476271-a159c71ab0b3?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 29,
       "destacado": true,
       "marca": "Trama",
@@ -1164,7 +1164,7 @@
         "XL",
         "XXL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+050",
+      "imagen": "https://images.unsplash.com/photo-1759521204368-689ee7651db8?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 27,
       "destacado": false,
       "marca": "Raíz",
@@ -1185,7 +1185,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+051",
+      "imagen": "https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 21,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -1206,7 +1206,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+052",
+      "imagen": "https://images.unsplash.com/photo-1617032869698-583c00770254?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 6,
       "destacado": false,
       "marca": "Línea Base",
@@ -1227,7 +1227,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+053",
+      "imagen": "https://images.unsplash.com/photo-1771074153183-5849e68c5da6?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 6,
       "destacado": false,
       "marca": "Cumbre",
@@ -1248,7 +1248,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+054",
+      "imagen": "https://images.unsplash.com/photo-1624548140150-108c3287f551?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 29,
       "destacado": false,
       "marca": "Aura Studio",
@@ -1269,7 +1269,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+055",
+      "imagen": "https://images.unsplash.com/photo-1649768722440-214c14158d65?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 50,
       "destacado": false,
       "marca": "Bahía",
@@ -1290,7 +1290,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+056",
+      "imagen": "https://images.unsplash.com/photo-1594587639708-095eb3778067?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 59,
       "destacado": true,
       "marca": "Distrito 21",
@@ -1311,7 +1311,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+057",
+      "imagen": "https://images.unsplash.com/photo-1578198576866-7e0ba6078128?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 0,
       "destacado": false,
       "marca": "Trama",
@@ -1332,7 +1332,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+058",
+      "imagen": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 43,
       "destacado": false,
       "marca": "Raíz",
@@ -1353,7 +1353,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+059",
+      "imagen": "https://images.unsplash.com/photo-1646300451176-f16171b2d03d?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 45,
       "destacado": false,
       "marca": "Impulso",
@@ -1374,7 +1374,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+060",
+      "imagen": "https://images.unsplash.com/photo-1727515546577-f7d82a47b51d?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 20,
       "destacado": false,
       "marca": "Horizonte",
@@ -1395,7 +1395,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+061",
+      "imagen": "https://images.unsplash.com/photo-1733322991133-2de13aa12c57?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 13,
       "destacado": false,
       "marca": "Cumbre",
@@ -1416,7 +1416,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+062",
+      "imagen": "https://images.unsplash.com/photo-1762154057377-cc9d3dd6900c?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 30,
       "destacado": false,
       "marca": "Aura Studio",
@@ -1437,7 +1437,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+063",
+      "imagen": "https://images.unsplash.com/photo-1733324961705-97bd6cd7f4ba?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 7,
       "destacado": true,
       "marca": "Bahía",
@@ -1458,7 +1458,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+064",
+      "imagen": "https://images.unsplash.com/photo-1733322987025-ab3d2d96e347?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 15,
       "destacado": false,
       "marca": "Distrito 21",
@@ -1479,7 +1479,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+065",
+      "imagen": "https://images.unsplash.com/photo-1581798149113-2e4c2e539c5a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 45,
       "destacado": false,
       "marca": "Trama",
@@ -1500,7 +1500,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+066",
+      "imagen": "https://images.unsplash.com/photo-1721990336298-90832e791b5a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 45,
       "destacado": false,
       "marca": "Raíz",
@@ -1521,7 +1521,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+067",
+      "imagen": "https://images.unsplash.com/photo-1777307224241-e0aa9dbea6f8?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 38,
       "destacado": false,
       "marca": "Impulso",
@@ -1542,7 +1542,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+068",
+      "imagen": "https://images.unsplash.com/photo-1733322986999-2ce54a7c6d0d?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 57,
       "destacado": false,
       "marca": "Horizonte",
@@ -1563,7 +1563,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+069",
+      "imagen": "https://images.unsplash.com/photo-1778616364959-ca037adc894a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 53,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -1584,7 +1584,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+070",
+      "imagen": "https://images.unsplash.com/photo-1525845859779-54d477ff291f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 7,
       "destacado": true,
       "marca": "Línea Base",
@@ -1605,7 +1605,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+071",
+      "imagen": "https://images.unsplash.com/photo-1646054224885-f978f5798312?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 24,
       "destacado": false,
       "marca": "Bahía",
@@ -1626,7 +1626,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+072",
+      "imagen": "https://images.unsplash.com/photo-1594633313515-7ad9334a2349?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 41,
       "destacado": false,
       "marca": "Distrito 21",
@@ -1647,7 +1647,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+073",
+      "imagen": "https://images.unsplash.com/photo-1772723347968-33fe581852b7?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 29,
       "destacado": false,
       "marca": "Trama",
@@ -1668,7 +1668,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+074",
+      "imagen": "https://images.unsplash.com/photo-1571423483570-eb27018d1ec0?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 19,
       "destacado": false,
       "marca": "Raíz",
@@ -1689,7 +1689,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+075",
+      "imagen": "https://images.unsplash.com/photo-1782786982102-81a4a9332080?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 17,
       "destacado": false,
       "marca": "Impulso",
@@ -1710,7 +1710,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+076",
+      "imagen": "https://images.unsplash.com/photo-1762342666147-97027524c876?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 0,
       "destacado": false,
       "marca": "Horizonte",
@@ -1731,7 +1731,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+077",
+      "imagen": "https://images.unsplash.com/photo-1785833336507-31a1006e9e06?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 21,
       "destacado": true,
       "marca": "Norte Urbano",
@@ -1752,7 +1752,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+078",
+      "imagen": "https://images.unsplash.com/photo-1603205319065-6ffbe8f0e5af?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 17,
       "destacado": false,
       "marca": "Línea Base",
@@ -1773,7 +1773,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+079",
+      "imagen": "https://images.unsplash.com/photo-1592301933927-35b597393c0a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 48,
       "destacado": false,
       "marca": "Cumbre",
@@ -1794,7 +1794,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+080",
+      "imagen": "https://images.unsplash.com/photo-1662113241217-499a8fe977a5?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 60,
       "destacado": false,
       "marca": "Aura Studio",
@@ -1815,7 +1815,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+081",
+      "imagen": "https://images.unsplash.com/photo-1789110853409-5a13c90a4450?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 44,
       "destacado": false,
       "marca": "Trama",
@@ -1836,7 +1836,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+082",
+      "imagen": "https://images.unsplash.com/photo-1593263049629-a6bbe863049f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 11,
       "destacado": false,
       "marca": "Raíz",
@@ -1857,7 +1857,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+083",
+      "imagen": "https://images.unsplash.com/photo-1789110854251-c4761785fd23?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 43,
       "destacado": false,
       "marca": "Impulso",
@@ -1878,7 +1878,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+084",
+      "imagen": "https://images.unsplash.com/photo-1789110521184-7bd44a7103fa?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 3,
       "destacado": true,
       "marca": "Horizonte",
@@ -1899,7 +1899,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+085",
+      "imagen": "https://images.unsplash.com/photo-1789110520350-db58d2271c63?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 10,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -1920,7 +1920,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+086",
+      "imagen": "https://images.unsplash.com/photo-1789110853422-48e169b8205c?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 38,
       "destacado": false,
       "marca": "Línea Base",
@@ -1941,7 +1941,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+087",
+      "imagen": "https://images.unsplash.com/photo-1789110854611-22488c76c35d?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 37,
       "destacado": false,
       "marca": "Cumbre",
@@ -1962,7 +1962,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+088",
+      "imagen": "https://images.unsplash.com/photo-1789110854417-28997be7605f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 18,
       "destacado": false,
       "marca": "Aura Studio",
@@ -1983,7 +1983,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+089",
+      "imagen": "https://images.unsplash.com/photo-1789110853967-ba316ccbdfb2?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 41,
       "destacado": false,
       "marca": "Bahía",
@@ -2004,7 +2004,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+090",
+      "imagen": "https://images.unsplash.com/photo-1789110519956-56326dceb60a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 33,
       "destacado": false,
       "marca": "Distrito 21",
@@ -2030,7 +2030,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+091",
+      "imagen": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 32,
       "destacado": true,
       "marca": "Impulso",
@@ -2056,7 +2056,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+092",
+      "imagen": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 33,
       "destacado": false,
       "marca": "Horizonte",
@@ -2082,7 +2082,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+093",
+      "imagen": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 60,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -2108,7 +2108,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+094",
+      "imagen": "https://images.unsplash.com/photo-1676379760823-ebf91f45de0b?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 44,
       "destacado": false,
       "marca": "Línea Base",
@@ -2134,7 +2134,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+095",
+      "imagen": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 0,
       "destacado": false,
       "marca": "Cumbre",
@@ -2160,7 +2160,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+096",
+      "imagen": "https://images.unsplash.com/photo-1727061180303-d91cdeca6f9c?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 5,
       "destacado": false,
       "marca": "Aura Studio",
@@ -2186,7 +2186,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+097",
+      "imagen": "https://images.unsplash.com/photo-1758702701300-372126112cb4?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 30,
       "destacado": false,
       "marca": "Bahía",
@@ -2212,7 +2212,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+098",
+      "imagen": "https://images.unsplash.com/photo-1759306188476-99169b6259e3?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 47,
       "destacado": true,
       "marca": "Distrito 21",
@@ -2238,7 +2238,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+099",
+      "imagen": "https://images.unsplash.com/photo-1641997465126-c73cc4070337?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 47,
       "destacado": false,
       "marca": "Trama",
@@ -2264,7 +2264,7 @@
         "43",
         "44"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+100",
+      "imagen": "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 12,
       "destacado": false,
       "marca": "Raíz",
@@ -2281,7 +2281,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+101",
+      "imagen": "https://images.unsplash.com/photo-1618354691792-d1d42acfd860?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 40,
       "destacado": false,
       "marca": "Norte Urbano",
@@ -2298,7 +2298,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+102",
+      "imagen": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 18,
       "destacado": false,
       "marca": "Línea Base",
@@ -2315,7 +2315,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+103",
+      "imagen": "https://images.unsplash.com/photo-1791323452838-0dd7c4db6df6?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 13,
       "destacado": false,
       "marca": "Cumbre",
@@ -2332,7 +2332,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+104",
+      "imagen": "https://images.unsplash.com/photo-1711443982852-b3df5c563448?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 21,
       "destacado": false,
       "marca": "Aura Studio",
@@ -2349,7 +2349,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+105",
+      "imagen": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 21,
       "destacado": true,
       "marca": "Bahía",
@@ -2366,7 +2366,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+106",
+      "imagen": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 66,
       "destacado": false,
       "marca": "Distrito 21",
@@ -2383,7 +2383,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+107",
+      "imagen": "https://images.unsplash.com/photo-1731404247714-f19f610b32d4?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 27,
       "destacado": false,
       "marca": "Trama",
@@ -2400,7 +2400,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+108",
+      "imagen": "https://images.unsplash.com/photo-1640026199235-c24aa417b552?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 72,
       "destacado": false,
       "marca": "Raíz",
@@ -2417,7 +2417,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+109",
+      "imagen": "https://images.unsplash.com/photo-1614330315526-166f2d71e544?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 17,
       "destacado": false,
       "marca": "Impulso",
@@ -2434,7 +2434,7 @@
       "tallas": [
         "Única"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+110",
+      "imagen": "https://images.unsplash.com/photo-1600857125164-499a823272b4?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 74,
       "destacado": false,
       "marca": "Horizonte",
@@ -2455,7 +2455,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+111",
+      "imagen": "https://images.unsplash.com/photo-1593419528756-3cdfa1615b86?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 46,
       "destacado": false,
       "marca": "Cumbre",
@@ -2476,7 +2476,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+112",
+      "imagen": "https://images.unsplash.com/photo-1682523426986-92746735ccc2?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 12,
       "destacado": true,
       "marca": "Aura Studio",
@@ -2497,7 +2497,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+113",
+      "imagen": "https://images.unsplash.com/photo-1635929171657-ccb333d714f5?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 58,
       "destacado": false,
       "marca": "Bahía",
@@ -2518,7 +2518,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+114",
+      "imagen": "https://images.unsplash.com/photo-1559278079-0bbb5e183b3d?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 0,
       "destacado": false,
       "marca": "Distrito 21",
@@ -2539,7 +2539,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+115",
+      "imagen": "https://images.unsplash.com/photo-1540254597053-3901b858d40f?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 4,
       "destacado": false,
       "marca": "Trama",
@@ -2560,7 +2560,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+116",
+      "imagen": "https://images.unsplash.com/photo-1600696491085-19dbbeb4f8c1?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 18,
       "destacado": false,
       "marca": "Raíz",
@@ -2581,7 +2581,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+117",
+      "imagen": "https://images.unsplash.com/photo-1788463127138-01e87414a936?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 24,
       "destacado": false,
       "marca": "Impulso",
@@ -2602,7 +2602,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+118",
+      "imagen": "https://images.unsplash.com/photo-1645207803533-e2cfe1382f2c?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 51,
       "destacado": false,
       "marca": "Horizonte",
@@ -2623,7 +2623,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+119",
+      "imagen": "https://images.unsplash.com/photo-1643622782660-30dedcd8d75a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 22,
       "destacado": true,
       "marca": "Norte Urbano",
@@ -2644,7 +2644,7 @@
         "L",
         "XL"
       ],
-      "imagen": "https://placehold.co/600x800/ECE7E1/252525.png?text=Producto+120",
+      "imagen": "https://images.unsplash.com/photo-1759674804375-3d0c038a0a6a?w=600&h=800&fit=crop&auto=format&q=80",
       "stock": 31,
       "destacado": false,
       "marca": "Línea Base",

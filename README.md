@@ -10,15 +10,18 @@ propio.
 
 ![Página de inicio de Hilo Norte](docs/capturas/inicio.png)
 
-| Catálogo con filtros | Detalle de producto |
+| Productos destacados | Catálogo con filtros |
 |---|---|
-| ![Catálogo](docs/capturas/catalogo.png) | ![Detalle de producto](docs/capturas/detalle-producto.png) |
+| ![Productos destacados](docs/capturas/destacados.png) | ![Catálogo](docs/capturas/catalogo.png) |
+| **Detalle de producto** | **Administración de productos** |
+| ![Detalle de producto](docs/capturas/detalle-producto.png) | ![Administración](docs/capturas/admin-productos.png) |
 | **Carrito** | **Compra** |
 | ![Carrito](docs/capturas/carrito.png) | ![Checkout](docs/capturas/checkout.png) |
-| **Administración de productos** | **Vista móvil** |
-| ![Administración](docs/capturas/admin-productos.png) | <img src="docs/capturas/movil-catalogo.png" alt="Catálogo en móvil" width="260"> |
 
-> Las imágenes de los productos son marcadores de posición (`placehold.co`) incluidos en los datos de ejemplo.
+<p align="center"><img src="docs/capturas/movil-catalogo.png" alt="Catálogo en móvil" width="300"></p>
+
+> Las fotos de los productos provienen de [Unsplash](https://unsplash.com) y se usan bajo la
+> [Licencia Unsplash](https://unsplash.com/license).
 
 ## Funcionalidades
 
@@ -175,7 +178,3 @@ JSON Server expone cada colección de `db.json` como un endpoint REST.
 | La página muestra un error al cargar datos | Verifica que `npm run api` esté corriendo en el puerto 3001. |
 | Los datos quedaron modificados tras probar compras | JSON Server escribe en `db.json`. Restaura el original con `git checkout -- db.json`. |
 | `npm run build` falla al prerenderizar | La compilación consulta la API: levántala antes de compilar. |
-
-## Autor
-
-**Santiago Sierra** — [github.com/SantiagoSierraA](https://github.com/SantiagoSierraA)
